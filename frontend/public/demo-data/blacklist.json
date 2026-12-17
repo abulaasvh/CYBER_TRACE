@@ -1,0 +1,1013 @@
+{
+  "apex-invest-tn.test": {
+    "domain": "apex-invest-tn.test",
+    "status": "Reported",
+    "source": "NCRP District Feed (Chennai)",
+    "date": "2026-10-28",
+    "category_or_reason": "Associated with TN Wealth VIP Telegram investment group.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 11,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "NCRP District Feed (Chennai)",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Reported",
+        "reason": "Associated with TN Wealth VIP Telegram investment group."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Reported",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "cdn-decoy-news.test": {
+    "domain": "cdn-decoy-news.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "chennai-megadeals.test": {
+    "domain": "chennai-megadeals.test",
+    "status": "Reported",
+    "source": "NCRP District Feed (Chennai)",
+    "date": "2026-11-01",
+    "category_or_reason": "Fake festival electronics storefront collecting UPI payments without delivery.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 13,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "NCRP District Feed (Chennai)",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Reported",
+        "reason": "Fake festival electronics storefront collecting UPI payments without delivery."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Reported",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "city-library.test": {
+    "domain": "city-library.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "crypto-doubler-ind.test": {
+    "domain": "crypto-doubler-ind.test",
+    "status": "Confirmed Blacklisted",
+    "source": "OSINT Feed (Sim)",
+    "date": "2026-09-29",
+    "category_or_reason": "Collects USDT TRC-20 deposits promising guaranteed returns.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "OSINT Feed (Sim)",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Collects USDT TRC-20 deposits promising guaranteed returns."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "expired-site.test": {
+    "domain": "expired-site.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "fresh-crypto-bonus.test": {
+    "domain": "fresh-crypto-bonus.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "icic1-verify-secure.test": {
+    "domain": "icic1-verify-secure.test",
+    "status": "Suspected",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 10,
+    "previous_action": null,
+    "related_blacklisted_domains": [
+      "icici-verify-secure.test"
+    ],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "icici-verify-secure.test": {
+    "domain": "icici-verify-secure.test",
+    "status": "Confirmed Blacklisted",
+    "source": "Banking CERT Advisory (Sim)",
+    "date": "2026-10-19",
+    "category_or_reason": "Look-alike banking KYC credential harvesting site mimicking icicibank.com.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 10,
+    "previous_action": null,
+    "related_blacklisted_domains": [
+      "icic1-verify-secure.test"
+    ],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "Banking CERT Advisory (Sim)",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Look-alike banking KYC credential harvesting site mimicking icicibank.com."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "icicibank.com": {
+    "domain": "icicibank.com",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [
+      "icic1-verify-secure.test",
+      "icici-verify-secure.test"
+    ],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "Protected Brand Registry",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "Allowlisted / benign entry: Official ICICI Bank domain."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "instant-rupee-loan.test": {
+    "domain": "instant-rupee-loan.test",
+    "status": "Confirmed Blacklisted",
+    "source": "TN Cyber Cell Internal Watchlist",
+    "date": "2026-09-10",
+    "category_or_reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": "Previous Section 79(3)(b) / takedown action recorded",
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "TN Cyber Cell Notice Log",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Reported",
+        "reason": "Illegal digital lending APK portal; Section 79(3)(b) notice issued."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "invest-example.test": {
+    "domain": "invest-example.test",
+    "status": "Confirmed Blacklisted",
+    "source": "TN Cyber Cell Watchlist",
+    "date": "2026-10-12",
+    "category_or_reason": "Repeated fake high-yield stock trading portal collecting funds via personal UPI handles.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 13,
+    "previous_action": null,
+    "related_blacklisted_domains": [
+      "invest-examples.test"
+    ],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "TN Cyber Cell Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Repeated fake high-yield stock trading portal collecting funds via personal UPI handles."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "invest-examples.test": {
+    "domain": "invest-examples.test",
+    "status": "Suspected",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 11,
+    "previous_action": null,
+    "related_blacklisted_domains": [
+      "invest-example.test"
+    ],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "madurai-megadeals.test": {
+    "domain": "madurai-megadeals.test",
+    "status": "Suspected",
+    "source": "Social Patrol Lead",
+    "date": "2026-11-06",
+    "category_or_reason": "Shares payment handle megadeals.pay@ybl with chennai-megadeals.test.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 12,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "Social Patrol Lead",
+        "source_type": "internal",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Shares payment handle megadeals.pay@ybl with chennai-megadeals.test."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "mega-deals-shop.test": {
+    "domain": "mega-deals-shop.test",
+    "status": "Reported",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Reported",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "new-bakery-orders.test": {
+    "domain": "new-bakery-orders.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "nonexistent-site.test": {
+    "domain": "nonexistent-site.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "protected-site.test": {
+    "domain": "protected-site.test",
+    "status": "Suspected",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "quickjobs-hiring.test": {
+    "domain": "quickjobs-hiring.test",
+    "status": "Reported",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Reported",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "sbi-kyc-update.test": {
+    "domain": "sbi-kyc-update.test",
+    "status": "Reported",
+    "source": "NCRP District Feed (Coimbatore)",
+    "date": "2026-10-25",
+    "category_or_reason": "Reported in multiple PAN/KYC SMS phishing complaints.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 10,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "NCRP District Feed (Coimbatore)",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Reported",
+        "reason": "Reported in multiple PAN/KYC SMS phishing complaints."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Reported",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "shortlink.test": {
+    "domain": "shortlink.test",
+    "status": "Suspected",
+    "source": "Local NCRP Reported Indicators File",
+    "date": null,
+    "category_or_reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "slow-site.test": {
+    "domain": "slow-site.test",
+    "status": "Not Found",
+    "source": "Configured Local Watchlists",
+    "date": null,
+    "category_or_reason": "Domain did not match any configured threat list.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 0,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "tn-govt-jobs-portal.test": {
+    "domain": "tn-govt-jobs-portal.test",
+    "status": "Confirmed Blacklisted",
+    "source": "TN Cyber Cell Watchlist",
+    "date": "2026-10-15",
+    "category_or_reason": "Impersonates Tamil Nadu government recruitment board and collects advance fees.",
+    "reliability": "high",
+    "previous_internal_complaint_count": 15,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "TN Cyber Cell Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Impersonates Tamil Nadu government recruitment board and collects advance fees."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Confirmed Blacklisted",
+        "reason": "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  },
+  "tnjobs-apply.test": {
+    "domain": "tnjobs-apply.test",
+    "status": "Suspected",
+    "source": "Cyber Patrol Crawler",
+    "date": "2026-11-04",
+    "category_or_reason": "Collects registration charges via tnjobs.hr@okaxis.",
+    "reliability": "medium",
+    "previous_internal_complaint_count": 15,
+    "previous_action": null,
+    "related_blacklisted_domains": [],
+    "source_checks": [
+      {
+        "source_id": "known_domains_catalog",
+        "source_name": "Cyber Patrol Crawler",
+        "source_type": "internal",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Collects registration charges via tnjobs.hr@okaxis."
+      },
+      {
+        "source_id": "tn_cyber_local_watchlist",
+        "source_name": "TN Cyber Cell Internal Watchlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      },
+      {
+        "source_id": "local_ncrp_reported_feed",
+        "source_name": "Local NCRP Reported Indicators File",
+        "source_type": "local_file",
+        "reliability": "medium",
+        "matched_status": "Suspected",
+        "reason": "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+      },
+      {
+        "source_id": "national_phish_archive_sim",
+        "source_name": "Simulated Protected Brand Allowlist",
+        "source_type": "internal",
+        "reliability": "high",
+        "matched_status": "Not Found",
+        "reason": "No match in this source."
+      }
+    ],
+    "indicator_notice": "Intelligence indicator \u2014 not a final decision."
+  }
+}

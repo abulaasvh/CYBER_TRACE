@@ -1,0 +1,97 @@
+version: "1.0"
+rules:
+  - id: prf_01_repeated_upi_across_complaints
+    name: "Repeated UPI ID across multiple complaints"
+    description: "Same UPI handle appears in 2 or more distinct NCRP complaints."
+    weight: 20
+    enabled: true
+
+  - id: prf_02_upi_inconsistent_with_business
+    name: "UPI handle inconsistent with claimed business"
+    description: "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle."
+    weight: 20
+    enabled: true
+
+  - id: prf_03_multiple_unrelated_upis
+    name: "Multiple unrelated UPI IDs or handles"
+    description: "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles."
+    weight: 15
+    enabled: true
+
+  - id: prf_04_payment_link_different_domain
+    name: "Payment link points to different domain"
+    description: "Checkout or payment link redirects or points to an external/unrelated domain."
+    weight: 15
+    enabled: true
+
+  - id: prf_05_crypto_only_or_wallet
+    name: "Cryptocurrency wallet or crypto-only payment"
+    description: "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT)."
+    weight: 18
+    enabled: true
+
+  - id: prf_06_gift_card_or_voucher
+    name: "Gift card or prepaid voucher payment"
+    description: "Site requests untraceable gift card codes or prepaid vouchers."
+    weight: 18
+    enabled: true
+
+  - id: prf_07_payment_details_in_image_or_plain_text
+    name: "Payment details embedded in image or plain text"
+    description: "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget."
+    weight: 12
+    enabled: true
+
+  - id: prf_08_payment_id_changed_between_scans
+    name: "Payment ID changed between scans of same site"
+    description: "Collected UPI or payment ID rotated compared to an earlier scan of the same domain."
+    weight: 18
+    enabled: true
+
+  - id: prf_09_advance_registration_or_processing_fee
+    name: "Advance registration or processing fee demanded"
+    description: "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit."
+    weight: 15
+    enabled: true
+
+  - id: prf_10_unauthorised_or_mimicked_gateway
+    name: "Unauthorised or mimicked payment gateway"
+    description: "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification."
+    weight: 20
+    enabled: true
+
+  - id: prf_11_direct_bank_transfer_personal_account
+    name: "Direct bank transfer / IMPS / NEFT to unverified account"
+    description: "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice."
+    weight: 14
+    enabled: true
+
+  - id: prf_12_anonymous_or_missing_beneficiary
+    name: "Anonymous payment / missing legal beneficiary name"
+    description: "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name."
+    weight: 12
+    enabled: true
+
+  - id: prf_13_high_urgency_payment_pressure
+    name: "Urgency countdown or threat paired with payment"
+    description: "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection."
+    weight: 12
+    enabled: true
+
+  - id: prf_14_no_cod_or_unrealistic_discount_prepay
+    name: "Prepaid-only checkout with unrealistic discount or return"
+    description: "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns."
+    weight: 12
+    enabled: true
+
+  - id: prf_15_card_or_cvv_pin_harvesting
+    name: "Raw card, CVV, ATM PIN, or OTP credential harvesting"
+    description: "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page."
+    weight: 20
+    enabled: true
+
+  - id: prf_16_international_or_unregulated_channel
+    name: "International wire or chat-only payment coordination"
+    description: "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer."
+    weight: 14
+    enabled: true

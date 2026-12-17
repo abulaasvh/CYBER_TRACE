@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-15T13:42:52.199310+00:00",
+  "synthetic_data_only": true,
+  "extraction_layers_used": [
+    "regex",
+    "spacy"
+  ],
+  "extraction_fallback_used": true,
+  "extraction_fallback_reason": "LLM disabled; regex + English spaCy cleanup only",
+  "classifier_llm_used": false,
+  "classifier_mode": "rule_based_fallback",
+  "counts": {
+    "complaints": 200,
+    "indicators": 669,
+    "campaigns": 4,
+    "scans": 11,
+    "assessments": 11,
+    "evidence_records": 22,
+    "screenshots": 10
+  },
+  "clustering_evaluation": {
+    "note": "Evaluation skipped during export: AttributeError"
+  }
+}

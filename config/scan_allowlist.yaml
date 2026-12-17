@@ -1,0 +1,35 @@
+version: "1.0"
+# WARNING: Keep allow_external_scan: false for offline/hackathon demo mode.
+# Enabling external scanning contacts live third-party infrastructure; ensure
+# legal authorization and isolated network egress before changing this flag.
+allow_external_scan: false
+
+limits:
+  page_timeout_ms: 6000
+  max_redirects: 10
+  max_page_bytes: 2097152
+  max_text_length: 8000
+  min_domain_interval_seconds: 1.0
+  user_agent: "CYBERTRACE-PassiveScanner/1.0 (+TN-Police-Hackathon-2026; passive-read-only)"
+
+allowed_hosts:
+  - "invest-example.test"
+  - "invest-examples.test"
+  - "icici-verify-secure.test"
+  - "quickjobs-hiring.test"
+  - "mega-deals-shop.test"
+  - "shortlink.test"
+  - "protected-site.test"
+  - "slow-site.test"
+  - "city-library.test"
+  - "expired-site.test"
+  - "nonexistent-site.test"
+  - "fresh-crypto-bonus.test"
+  - "new-bakery-orders.test"
+  - "tn-govt-jobs-portal.test"
+  - "tnjobs-apply.test"
+  - "icic1-verify-secure.test"
+  - "sbi-kyc-update.test"
+  - "chennai-megadeals.test"
+  - "madurai-megadeals.test"
+  - "apex-invest-tn.test"

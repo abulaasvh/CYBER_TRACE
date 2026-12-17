@@ -1,0 +1,29 @@
+version: "1.0"
+# Lookup mode: "fixture" (default offline demo) or "live" (requires allow_live_intel_lookup: true)
+mode: "fixture"
+allow_live_intel_lookup: false
+fixture_file: "data/intel_fixtures.json"
+
+live_lookup:
+  timeout_seconds: 5
+  cache_ttl_hours: 24
+  min_interval_seconds: 1.0
+
+cdn_and_hosting_stoplist:
+  nameservers:
+    - "ns1.cloudflare.com"
+    - "ns2.cloudflare.com"
+    - "ns1.vercel-dns.com"
+    - "ns2.vercel-dns.com"
+    - "dns1.registrar-servers.com"
+  ips:
+    - "104.21.10.10"
+    - "172.67.10.10"
+  asns:
+    - "AS13335"
+    - "AS16509"
+  hosting_providers:
+    - "Cloudflare, Inc."
+    - "Amazon CloudFront"
+    - "Fastly, Inc."
+    - "Akamai Technologies"

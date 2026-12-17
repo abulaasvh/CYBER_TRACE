@@ -1,0 +1,66 @@
+version: "1.0"
+sources:
+  - id: tn_cyber_local_watchlist
+    name: "TN Cyber Cell Internal Watchlist"
+    type: "internal"
+    reliability: "high"
+    enabled: true
+    description: "Internal confirmed synthetic watchlist of flagged scam domains and payment handles."
+    domains:
+      - "invest-example.test"
+      - "icici-verify-secure.test"
+      - "tn-govt-jobs-portal.test"
+      - "instant-rupee-loan.test"
+      - "fast-courier-customs.test"
+      - "crypto-doubler-ind.test"
+      - "hdfc-pan-refresh.test"
+    upis:
+      - "sample@upi"
+      - "tnjobs.hr@okaxis"
+      - "megadeals.pay@ybl"
+      - "quickjobs.hr@okaxis"
+    phones:
+      - "+919840011223"
+
+  - id: local_ncrp_reported_feed
+    name: "Local NCRP Reported Indicators File"
+    type: "local_file"
+    reliability: "medium"
+    enabled: true
+    description: "Domains reported across multiple NCRP district submissions or suspected via look-alike patrol."
+    reported_domains:
+      - "apex-invest-tn.test"
+      - "quickjobs-hiring.test"
+      - "mega-deals-shop.test"
+      - "sbi-kyc-update.test"
+      - "chennai-megadeals.test"
+      - "timeout-gateway.test"
+      - "paytm-kyc-express.test"
+    suspected_domains:
+      - "invest-examples.test"
+      - "icic1-verify-secure.test"
+      - "tnjobs-apply.test"
+      - "madurai-megadeals.test"
+      - "shortlink.test"
+      - "protected-site.test"
+
+  - id: national_cert_authorised_feed
+    name: "National Authorised Threat Feed (External)"
+    type: "authorised_feed"
+    reliability: "high"
+    enabled: false
+    description: "Optional authorised external intelligence feed; disabled in offline demo mode."
+    domains: []
+
+  - id: national_phish_archive_sim
+    name: "Simulated Protected Brand Allowlist"
+    type: "internal"
+    reliability: "high"
+    enabled: true
+    protected_brands:
+      - "icicibank.com"
+      - "onlinesbi.sbi"
+      - "hdfcbank.com"
+      - "tn.gov.in"
+      - "tnusrb.tn.gov.in"
+      - "nseindia.com"

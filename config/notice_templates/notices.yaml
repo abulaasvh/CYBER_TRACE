@@ -1,0 +1,105 @@
+# Editable DRAFT Section 79(3)(b) Notice Templates
+#
+# IMPORTANT LEGAL DISCLAIMER:
+# Do NOT treat the placeholder text below as approved statutory wording.
+# The Tamil Nadu Police Cyber Crime Wing Legal Section must supply, review,
+# and approve all official statutory citations and legal language before any
+# notice is issued outside this hackathon prototype.
+#
+# Available Jinja-style placeholders:
+#   {{ intermediary }}
+#   {{ url }}
+#   {{ domain }}
+#   {{ verified_category }}
+#   {{ complaint_refs }}
+#   {{ evidence_sha256 }}
+#   {{ evidence_timestamp }}
+#   {{ requesting_officer }}
+#   {{ notice_date }}
+#   {{ justification }}
+
+disclaimer_banner: "DRAFT - for officer review and legal vetting"
+legal_review_note: >-
+  [PLACEHOLDER - LEGAL VETTING REQUIRED: Cyber Crime Wing legal counsel must
+  insert and approve the official Section 79(3)(b) statutory text, intermediary
+  obligations, response timeline, and competent authority signature block prior
+  to operational dispatch.]
+
+default_template:
+  subject: "DRAFT Notice for Removal / Disabling of Access - {{ domain }} ({{ verified_category }})"
+  opening: >-
+    [EDITABLE LEGAL OPENING PLACEHOLDER - To be supplied and approved by the
+    Cyber Crime Wing Legal Section. Reference intermediary: {{ intermediary }}.]
+  justification: >-
+    Preliminary digital intelligence review, verified by an authorised officer
+    on {{ notice_date }}, identified the online resource {{ url }} (domain:
+    {{ domain }}) under the verified category '{{ verified_category }}' based on
+    the confirmed red flags and preserved technical evidence listed below.
+    Related complaint reference(s): {{ complaint_refs }}.
+  action_requested: >-
+    [EDITABLE ACTION REQUEST PLACEHOLDER - Legal Section to specify the exact
+    statutory compliance request, preservation period, and contact email for
+    {{ intermediary }}.]
+  closing: >-
+    [EDITABLE CLOSING PLACEHOLDER - Authorised requesting officer:
+    {{ requesting_officer }}. Statutory sign-off block to be inserted by legal
+    counsel.]
+
+categories:
+  "Fake Investment":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) presents
+      characteristics consistent with a suspected fraudulent investment scheme
+      ({{ verified_category }}), including the confirmed red flags listed below.
+      Related complaint reference(s): {{ complaint_refs }}.
+  "Fake Bank":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) appears
+      to impersonate a banking/financial institution login interface
+      ({{ verified_category }}), based on the confirmed red flags listed below.
+      Related complaint reference(s): {{ complaint_refs }}.
+  "Phishing":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      credential-harvesting or deceptive impersonation indicators
+      ({{ verified_category }}), supported by the confirmed red flags and
+      preserved evidence hash {{ evidence_sha256 }}.
+  "Fake Job":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      indicators consistent with a suspected fake recruitment or advance-fee job
+      scheme ({{ verified_category }}). Related complaint reference(s):
+      {{ complaint_refs }}.
+  "Fake Shopping":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      indicators consistent with a suspected fraudulent e-commerce storefront
+      ({{ verified_category }}). Related complaint reference(s):
+      {{ complaint_refs }}.
+  "Crypto Scam":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      indicators consistent with a suspected cryptocurrency fraud scheme
+      ({{ verified_category }}). Related complaint reference(s):
+      {{ complaint_refs }}.
+  "Fake Government":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) appears
+      to impersonate a government portal or service ({{ verified_category }}).
+      Related complaint reference(s): {{ complaint_refs }}.
+  "Impersonation":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      brand or entity impersonation indicators ({{ verified_category }}).
+      Related complaint reference(s): {{ complaint_refs }}.
+  "Fake Customer Care":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      indicators consistent with fake customer-care solicitation
+      ({{ verified_category }}). Related complaint reference(s):
+      {{ complaint_refs }}.
+  "Other Cyber-Fraud":
+    justification: >-
+      Officer-verified review indicates {{ url }} (domain: {{ domain }}) exhibits
+      indicators of suspected cyber-fraud ({{ verified_category }}). Related
+      complaint reference(s): {{ complaint_refs }}.

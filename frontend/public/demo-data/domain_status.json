@@ -1,0 +1,316 @@
+{
+  "apex-invest-tn.test": {
+    "domain": "apex-invest-tn.test",
+    "status": "Previously Reported",
+    "source": "NCRP District Feed (Chennai)",
+    "reported_date": "2026-10-28",
+    "reason": "Associated with TN Wealth VIP Telegram investment group.",
+    "reliability": "high",
+    "complaint_count": 11,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "cdn-decoy-news.test": {
+    "domain": "cdn-decoy-news.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "chennai-megadeals.test": {
+    "domain": "chennai-megadeals.test",
+    "status": "Previously Reported",
+    "source": "NCRP District Feed (Chennai)",
+    "reported_date": "2026-11-01",
+    "reason": "Fake festival electronics storefront collecting UPI payments without delivery.",
+    "reliability": "high",
+    "complaint_count": 13,
+    "districts": [
+      "Coimbatore",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "city-library.test": {
+    "domain": "city-library.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "crypto-doubler-ind.test": {
+    "domain": "crypto-doubler-ind.test",
+    "status": "Blacklisted",
+    "source": "OSINT Feed (Sim)",
+    "reported_date": "2026-09-29",
+    "reason": "Collects USDT TRC-20 deposits promising guaranteed returns.",
+    "reliability": "high",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "expired-site.test": {
+    "domain": "expired-site.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "fresh-crypto-bonus.test": {
+    "domain": "fresh-crypto-bonus.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "icic1-verify-secure.test": {
+    "domain": "icic1-verify-secure.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 10,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "icici-verify-secure.test": {
+    "domain": "icici-verify-secure.test",
+    "status": "Blacklisted",
+    "source": "Banking CERT Advisory (Sim)",
+    "reported_date": "2026-10-19",
+    "reason": "Look-alike banking KYC credential harvesting site mimicking icicibank.com.",
+    "reliability": "high",
+    "complaint_count": 10,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "icicibank.com": {
+    "domain": "icicibank.com",
+    "status": "Whitelisted/Benign",
+    "source": "Protected Brand Registry",
+    "reported_date": "2026-01-01",
+    "reason": "Official ICICI Bank domain.",
+    "reliability": "high",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "instant-rupee-loan.test": {
+    "domain": "instant-rupee-loan.test",
+    "status": "Previously Actioned",
+    "source": "TN Cyber Cell Notice Log",
+    "reported_date": "2026-09-10",
+    "reason": "Illegal digital lending APK portal; Section 79(3)(b) notice issued.",
+    "reliability": "high",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "invest-example.test": {
+    "domain": "invest-example.test",
+    "status": "Blacklisted",
+    "source": "TN Cyber Cell Watchlist",
+    "reported_date": "2026-10-12",
+    "reason": "Repeated fake high-yield stock trading portal collecting funds via personal UPI handles.",
+    "reliability": "high",
+    "complaint_count": 13,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "invest-examples.test": {
+    "domain": "invest-examples.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 11,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "madurai-megadeals.test": {
+    "domain": "madurai-megadeals.test",
+    "status": "Under Monitoring",
+    "source": "Social Patrol Lead",
+    "reported_date": "2026-11-06",
+    "reason": "Shares payment handle megadeals.pay@ybl with chennai-megadeals.test.",
+    "reliability": "medium",
+    "complaint_count": 12,
+    "districts": [
+      "Chennai",
+      "Erode",
+      "Madurai",
+      "Salem"
+    ]
+  },
+  "mega-deals-shop.test": {
+    "domain": "mega-deals-shop.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "new-bakery-orders.test": {
+    "domain": "new-bakery-orders.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "nonexistent-site.test": {
+    "domain": "nonexistent-site.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "protected-site.test": {
+    "domain": "protected-site.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "quickjobs-hiring.test": {
+    "domain": "quickjobs-hiring.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "sbi-kyc-update.test": {
+    "domain": "sbi-kyc-update.test",
+    "status": "Previously Reported",
+    "source": "NCRP District Feed (Coimbatore)",
+    "reported_date": "2026-10-25",
+    "reason": "Reported in multiple PAN/KYC SMS phishing complaints.",
+    "reliability": "high",
+    "complaint_count": 10,
+    "districts": [
+      "Chennai",
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  },
+  "shortlink.test": {
+    "domain": "shortlink.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "slow-site.test": {
+    "domain": "slow-site.test",
+    "status": "New",
+    "source": "Local Intelligence Catalog",
+    "reported_date": null,
+    "reason": "Domain has not been previously recorded in the local intelligence catalog.",
+    "reliability": "unverified",
+    "complaint_count": 0,
+    "districts": []
+  },
+  "tn-govt-jobs-portal.test": {
+    "domain": "tn-govt-jobs-portal.test",
+    "status": "Blacklisted",
+    "source": "TN Cyber Cell Watchlist",
+    "reported_date": "2026-10-15",
+    "reason": "Impersonates Tamil Nadu government recruitment board and collects advance fees.",
+    "reliability": "high",
+    "complaint_count": 15,
+    "districts": [
+      "Chennai",
+      "Erode",
+      "Madurai",
+      "Salem"
+    ]
+  },
+  "tnjobs-apply.test": {
+    "domain": "tnjobs-apply.test",
+    "status": "Under Monitoring",
+    "source": "Cyber Patrol Crawler",
+    "reported_date": "2026-11-04",
+    "reason": "Collects registration charges via tnjobs.hr@okaxis.",
+    "reliability": "medium",
+    "complaint_count": 15,
+    "districts": [
+      "Coimbatore",
+      "Tiruchirappalli",
+      "Tirunelveli",
+      "Vellore"
+    ]
+  }
+}

@@ -1,0 +1,1414 @@
+{
+  "apex-invest-tn.test": {
+    "domain": "apex-invest-tn.test",
+    "registrar": "GlobalDom Brokers Inc",
+    "created_date": "2026-10-25",
+    "expiry_date": "2027-10-25",
+    "domain_age_days": 50,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@globaldom.test",
+    "legal_email": "legal@globaldom.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.24"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.offshore-apexdns.test",
+        "ns2.offshore-apexdns.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.offshore-apexdns.test",
+      "ns2.offshore-apexdns.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.24",
+    "asn": "AS64510",
+    "hosting_provider": "ApexVPS Offshore Ltd",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Self-Signed Sim CA",
+    "ssl_valid_from": "2026-10-25",
+    "ssl_valid_to": "2027-10-25",
+    "ssl_valid": false,
+    "ssl_serial": "0x1100C3",
+    "ssl_fingerprint": "SHA256:11:AA:22:BB:10:03",
+    "history": [
+      {
+        "date": "2026-10-25",
+        "ip_address": "203.0.113.24",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Initial DNS provisioning"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:42.923387",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "cdn-decoy-news.test": {
+    "domain": "cdn-decoy-news.test",
+    "registrar": "Civic Media Registrar",
+    "created_date": "2020-02-14",
+    "expiry_date": "2028-02-14",
+    "domain_age_days": 2495,
+    "is_newly_registered": false,
+    "status": "ok",
+    "abuse_email": "abuse@civicmedia.test",
+    "legal_email": "legal@civicmedia.test",
+    "dns_records": {
+      "A": [
+        "104.21.10.10"
+      ],
+      "AAAA": [
+        "2606:4700:3030::6815:0a0a"
+      ],
+      "NS": [
+        "ns1.cloudflare.com",
+        "ns2.cloudflare.com"
+      ],
+      "MX": [
+        "10 mail.cdn-decoy-news.test"
+      ],
+      "TXT": [
+        "v=spf1 include:_spf.google.com ~all"
+      ]
+    },
+    "nameservers": [
+      "ns1.cloudflare.com",
+      "ns2.cloudflare.com"
+    ],
+    "mx_records": [
+      "10 mail.cdn-decoy-news.test"
+    ],
+    "txt_records": [
+      "v=spf1 include:_spf.google.com ~all"
+    ],
+    "aaaa_records": [
+      "2606:4700:3030::6815:0a0a"
+    ],
+    "ip_address": "104.21.10.10",
+    "asn": "AS13335",
+    "hosting_provider": "Cloudflare, Inc.",
+    "cdn_proxy": true,
+    "privacy_protected": false,
+    "ssl_issuer": "Cloudflare Sim ECC CA",
+    "ssl_valid_from": "2026-08-15",
+    "ssl_valid_to": "2027-08-15",
+    "ssl_valid": true,
+    "ssl_serial": "0x7700F9",
+    "ssl_fingerprint": "SHA256:77:AA:88:BB:99:09",
+    "history": [
+      {
+        "date": "2020-02-14",
+        "ip_address": "104.21.10.10",
+        "nameservers": [
+          "ns1.cloudflare.com",
+          "ns2.cloudflare.com"
+        ],
+        "note": "Benign news site sharing Cloudflare CDN IP/NS (must NOT merge with protected-site.test)"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.014042",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "chennai-megadeals.test": {
+    "domain": "chennai-megadeals.test",
+    "registrar": "FastCheap Domains Ltd",
+    "created_date": "2026-11-01",
+    "expiry_date": "2027-11-01",
+    "domain_age_days": 43,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@fastcheap.test",
+    "legal_email": "legal@fastcheap.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.102"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.shop-b.test",
+        "ns2.shop-b.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.shop-b.test",
+      "ns2.shop-b.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.102",
+    "asn": "AS64531",
+    "hosting_provider": "SouthNet Cloud",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "GTS Sim CA",
+    "ssl_valid_from": "2026-11-01",
+    "ssl_valid_to": "2027-01-30",
+    "ssl_valid": true,
+    "ssl_serial": "0x5500A2",
+    "ssl_fingerprint": "SHA256:55:11:22:33:44:02",
+    "history": [
+      {
+        "date": "2026-11-01",
+        "ip_address": "203.0.113.102",
+        "nameservers": [
+          "ns1.shop-b.test",
+          "ns2.shop-b.test"
+        ],
+        "note": "Registered 1 day before mega-deals-shop.test via same registrar"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.099427",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "city-library.test": {
+    "domain": "city-library.test",
+    "registrar": "National Informatics Registrar",
+    "created_date": "2014-03-15",
+    "expiry_date": "2030-03-15",
+    "domain_age_days": 4657,
+    "is_newly_registered": false,
+    "status": "ok",
+    "abuse_email": "security@city-library.test",
+    "legal_email": "director@city-library.test",
+    "dns_records": {
+      "A": [
+        "192.0.2.50"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.civicnet.test",
+        "ns2.civicnet.test"
+      ],
+      "MX": [
+        "10 mail.city-library.test"
+      ],
+      "TXT": [
+        "v=spf1 mx -all"
+      ]
+    },
+    "nameservers": [
+      "ns1.civicnet.test",
+      "ns2.civicnet.test"
+    ],
+    "mx_records": [
+      "10 mail.city-library.test"
+    ],
+    "txt_records": [
+      "v=spf1 mx -all"
+    ],
+    "aaaa_records": [],
+    "ip_address": "192.0.2.50",
+    "asn": "AS64496",
+    "hosting_provider": "TN Civic Data Center",
+    "cdn_proxy": false,
+    "privacy_protected": false,
+    "ssl_issuer": "DigiCert Civic Sim CA",
+    "ssl_valid_from": "2026-01-01",
+    "ssl_valid_to": "2027-12-31",
+    "ssl_valid": true,
+    "ssl_serial": "0xAA0001",
+    "ssl_fingerprint": "SHA256:AA:00:01:02:03:04",
+    "history": [
+      {
+        "date": "2014-03-15",
+        "ip_address": "192.0.2.50",
+        "nameservers": [
+          "ns1.civicnet.test",
+          "ns2.civicnet.test"
+        ],
+        "note": "Long-standing municipal library domain with stable IP and valid SSL"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.217425",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "crypto-doubler-ind.test": {
+    "domain": "crypto-doubler-ind.test",
+    "registrar": "AnonShield Domains",
+    "created_date": "2026-09-20",
+    "expiry_date": "2027-09-20",
+    "domain_age_days": 85,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@anonshield.test",
+    "legal_email": "legal@anonshield.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.220"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.cryptoscams.test",
+        "ns2.cryptoscams.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.cryptoscams.test",
+      "ns2.cryptoscams.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.220",
+    "asn": "AS64551",
+    "hosting_provider": "Vortex Transit",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Let's Encrypt Sim R3",
+    "ssl_valid_from": "2026-09-21",
+    "ssl_valid_to": "2026-12-20",
+    "ssl_valid": true,
+    "ssl_serial": "0xDD0011",
+    "ssl_fingerprint": "SHA256:DD:00:11:22:33:44",
+    "history": [],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.329456",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "expired-site.test": {
+    "domain": "expired-site.test",
+    "registrar": "LegacyReg Services",
+    "created_date": "2024-11-01",
+    "expiry_date": "2025-11-01",
+    "domain_age_days": 773,
+    "is_newly_registered": false,
+    "status": "expired / pendingDelete",
+    "abuse_email": "abuse@legacyreg.test",
+    "legal_email": "legal@legacyreg.test",
+    "dns_records": {
+      "A": [
+        "192.0.2.250"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.parking-expired.test",
+        "ns2.parking-expired.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.parking-expired.test",
+      "ns2.parking-expired.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "192.0.2.250",
+    "asn": "AS64497",
+    "hosting_provider": "Expired Parking Pool",
+    "cdn_proxy": false,
+    "privacy_protected": false,
+    "ssl_issuer": "Let's Encrypt Sim R3",
+    "ssl_valid_from": "2025-08-01",
+    "ssl_valid_to": "2025-10-30",
+    "ssl_valid": false,
+    "ssl_serial": "0xBB0002",
+    "ssl_fingerprint": "SHA256:BB:00:02:03:04:05",
+    "history": [
+      {
+        "date": "2025-11-02",
+        "ip_address": "192.0.2.250",
+        "nameservers": [
+          "ns1.parking-expired.test",
+          "ns2.parking-expired.test"
+        ],
+        "note": "Domain expired and moved to registrar parking nameservers"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.409768",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "fresh-crypto-bonus.test": {
+    "domain": "fresh-crypto-bonus.test",
+    "registrar": "AnonShield Domains",
+    "created_date": "2026-12-11",
+    "expiry_date": "2027-12-11",
+    "domain_age_days": 3,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@anonshield.test",
+    "legal_email": "legal@anonshield.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.235"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.freshbonus.test",
+        "ns2.freshbonus.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.freshbonus.test",
+      "ns2.freshbonus.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.235",
+    "asn": "AS64560",
+    "hosting_provider": "AnonHost Offshore",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Self-Signed Sim CA",
+    "ssl_valid_from": "2026-12-11",
+    "ssl_valid_to": "2027-03-11",
+    "ssl_valid": false,
+    "ssl_serial": "0xFF0091",
+    "ssl_fingerprint": "SHA256:FF:00:91:92:93:94",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "ip_address": "203.0.113.235",
+        "nameservers": [
+          "ns1.freshbonus.test",
+          "ns2.freshbonus.test"
+        ],
+        "note": "Brand new 3-day-old crypto bonus domain (not in blacklist or complaint history)"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.493973",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "icic1-verify-secure.test": {
+    "domain": "icic1-verify-secure.test",
+    "registrar": "AnonShield Domains",
+    "created_date": "2026-12-08",
+    "expiry_date": "2027-12-08",
+    "domain_age_days": 6,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@anonshield.test",
+    "legal_email": "legal@anonshield.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.82"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.phish-edge-2.test",
+        "ns2.phish-edge-2.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.phish-edge-2.test",
+      "ns2.phish-edge-2.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.82",
+    "asn": "AS64521",
+    "hosting_provider": "DeltaNet VPS",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "ZeroSSL Sim CA",
+    "ssl_valid_from": "2026-12-08",
+    "ssl_valid_to": "2027-03-08",
+    "ssl_valid": true,
+    "ssl_serial": "0x9F44A1B2C3D4",
+    "ssl_fingerprint": "SHA256:9F:44:A1:B2:C3:D4:E5:F6",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "ip_address": "203.0.113.82",
+        "nameservers": [
+          "ns1.phish-edge-2.test",
+          "ns2.phish-edge-2.test"
+        ],
+        "note": "Uses identical SSL certificate serial 0x9F44A1B2C3D4"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.579607",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "icici-verify-secure.test": {
+    "domain": "icici-verify-secure.test",
+    "registrar": "AnonShield Domains",
+    "created_date": "2026-12-08",
+    "expiry_date": "2027-12-08",
+    "domain_age_days": 6,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@anonshield.test",
+    "legal_email": "legal@anonshield.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.81"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.phish-edge-1.test",
+        "ns2.phish-edge-1.test"
+      ],
+      "MX": [
+        "10 mx.icici-verify-secure.test"
+      ],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.phish-edge-1.test",
+      "ns2.phish-edge-1.test"
+    ],
+    "mx_records": [
+      "10 mx.icici-verify-secure.test"
+    ],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.81",
+    "asn": "AS64520",
+    "hosting_provider": "Vortex Transit",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "ZeroSSL Sim CA",
+    "ssl_valid_from": "2026-12-08",
+    "ssl_valid_to": "2027-03-08",
+    "ssl_valid": true,
+    "ssl_serial": "0x9F44A1B2C3D4",
+    "ssl_fingerprint": "SHA256:9F:44:A1:B2:C3:D4:E5:F6",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "ip_address": "203.0.113.81",
+        "nameservers": [
+          "ns1.phish-edge-1.test",
+          "ns2.phish-edge-1.test"
+        ],
+        "note": "Newly registered 6-day-old phishing look-alike with wildcard/shared cert 0x9F44A1B2C3D4"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.659053",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "icicibank.com": {
+    "domain": "icicibank.com",
+    "registrar": "CSC Corporate Domains, Inc.",
+    "created_date": "1996-06-18",
+    "expiry_date": "2030-06-17",
+    "domain_age_days": 11136,
+    "is_newly_registered": false,
+    "status": "clientTransferProhibited",
+    "abuse_email": "abuse@icicibank.com",
+    "legal_email": "legal@icicibank.com",
+    "dns_records": {
+      "A": [
+        "192.0.2.10"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.icicibank.com",
+        "ns2.icicibank.com"
+      ],
+      "MX": [
+        "10 mail.icicibank.com"
+      ],
+      "TXT": [
+        "v=spf1 include:spf.icicibank.com -all"
+      ]
+    },
+    "nameservers": [
+      "ns1.icicibank.com",
+      "ns2.icicibank.com"
+    ],
+    "mx_records": [
+      "10 mail.icicibank.com"
+    ],
+    "txt_records": [
+      "v=spf1 include:spf.icicibank.com -all"
+    ],
+    "aaaa_records": [],
+    "ip_address": "192.0.2.10",
+    "asn": "AS64498",
+    "hosting_provider": "ICICI Bank Enterprise DC",
+    "cdn_proxy": false,
+    "privacy_protected": false,
+    "ssl_issuer": "DigiCert EV Sim CA",
+    "ssl_valid_from": "2026-01-01",
+    "ssl_valid_to": "2027-01-01",
+    "ssl_valid": true,
+    "ssl_serial": "0xEE0001",
+    "ssl_fingerprint": "SHA256:EE:00:01:02:03:04",
+    "history": [],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.744257",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "instant-rupee-loan.test": {
+    "domain": "instant-rupee-loan.test",
+    "registrar": "OffshorePrivacy Registrar LLC",
+    "created_date": "2026-08-01",
+    "expiry_date": "2027-08-01",
+    "domain_age_days": 135,
+    "is_newly_registered": false,
+    "status": "clientHold",
+    "abuse_email": "abuse@offshore-reg.test",
+    "legal_email": "legal@offshore-reg.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.210"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.loanpark.test",
+        "ns2.loanpark.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.loanpark.test",
+      "ns2.loanpark.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.210",
+    "asn": "AS64550",
+    "hosting_provider": "IsolatedSinkhole",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Self-Signed Sim CA",
+    "ssl_valid_from": "2026-08-01",
+    "ssl_valid_to": "2026-11-01",
+    "ssl_valid": false,
+    "ssl_serial": "0xCC0010",
+    "ssl_fingerprint": "SHA256:CC:00:10:20:30:40",
+    "history": [],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.826639",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "invest-example.test": {
+    "domain": "invest-example.test",
+    "registrar": "OffshorePrivacy Registrar LLC",
+    "created_date": "2026-10-20",
+    "expiry_date": "2027-10-20",
+    "domain_age_days": 55,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@offshore-reg.test",
+    "legal_email": "legal@offshore-reg.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.11"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.offshore-apexdns.test",
+        "ns2.offshore-apexdns.test"
+      ],
+      "MX": [
+        "10 mail.invest-example.test"
+      ],
+      "TXT": [
+        "v=spf1 ~all"
+      ]
+    },
+    "nameservers": [
+      "ns1.offshore-apexdns.test",
+      "ns2.offshore-apexdns.test"
+    ],
+    "mx_records": [
+      "10 mail.invest-example.test"
+    ],
+    "txt_records": [
+      "v=spf1 ~all"
+    ],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.11",
+    "asn": "AS64510",
+    "hosting_provider": "ApexVPS Offshore Ltd",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Let's Encrypt Sim R3",
+    "ssl_valid_from": "2026-10-21",
+    "ssl_valid_to": "2027-01-19",
+    "ssl_valid": true,
+    "ssl_serial": "0x1100A1",
+    "ssl_fingerprint": "SHA256:11:AA:22:BB:10:01",
+    "history": [
+      {
+        "date": "2026-10-20",
+        "ip_address": "203.0.113.10",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Initial registration and DNS A record observed"
+      },
+      {
+        "date": "2026-11-15",
+        "ip_address": "203.0.113.11",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "A record rotated from 203.0.113.10 to 203.0.113.11"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.906054",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "invest-examples.test": {
+    "domain": "invest-examples.test",
+    "registrar": "OffshorePrivacy Registrar LLC",
+    "created_date": "2026-11-05",
+    "expiry_date": "2027-11-05",
+    "domain_age_days": 39,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@offshore-reg.test",
+    "legal_email": "legal@offshore-reg.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.19"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.offshore-apexdns.test",
+        "ns2.offshore-apexdns.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.offshore-apexdns.test",
+      "ns2.offshore-apexdns.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.19",
+    "asn": "AS64511",
+    "hosting_provider": "KiteCloud Hosting",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Let's Encrypt Sim R3",
+    "ssl_valid_from": "2026-11-06",
+    "ssl_valid_to": "2027-02-04",
+    "ssl_valid": true,
+    "ssl_serial": "0x1100B2",
+    "ssl_fingerprint": "SHA256:11:AA:22:BB:10:02",
+    "history": [
+      {
+        "date": "2026-11-05",
+        "ip_address": "203.0.113.19",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Registered as clone domain sharing offshore-apexdns.test nameservers"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:43.993116",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "madurai-megadeals.test": {
+    "domain": "madurai-megadeals.test",
+    "registrar": "FastCheap Domains Ltd",
+    "created_date": "2026-11-03",
+    "expiry_date": "2027-11-03",
+    "domain_age_days": 41,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@fastcheap.test",
+    "legal_email": "legal@fastcheap.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.103"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.shop-c.test",
+        "ns2.shop-c.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.shop-c.test",
+      "ns2.shop-c.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.103",
+    "asn": "AS64532",
+    "hosting_provider": "Pinnacle Host",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "GTS Sim CA",
+    "ssl_valid_from": "2026-11-03",
+    "ssl_valid_to": "2027-02-01",
+    "ssl_valid": true,
+    "ssl_serial": "0x5500A3",
+    "ssl_fingerprint": "SHA256:55:11:22:33:44:03",
+    "history": [
+      {
+        "date": "2026-11-03",
+        "ip_address": "203.0.113.103",
+        "nameservers": [
+          "ns1.shop-c.test",
+          "ns2.shop-c.test"
+        ],
+        "note": "Registered in same early-November FastCheap Domains batch"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.073667",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "mega-deals-shop.test": {
+    "domain": "mega-deals-shop.test",
+    "registrar": "FastCheap Domains Ltd",
+    "created_date": "2026-11-02",
+    "expiry_date": "2027-11-02",
+    "domain_age_days": 42,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@fastcheap.test",
+    "legal_email": "legal@fastcheap.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.101"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.shop-a.test",
+        "ns2.shop-a.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.shop-a.test",
+      "ns2.shop-a.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.101",
+    "asn": "AS64530",
+    "hosting_provider": "MetroVPS",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "GTS Sim CA",
+    "ssl_valid_from": "2026-11-02",
+    "ssl_valid_to": "2027-01-31",
+    "ssl_valid": true,
+    "ssl_serial": "0x5500A1",
+    "ssl_fingerprint": "SHA256:55:11:22:33:44:01",
+    "history": [
+      {
+        "date": "2026-11-02",
+        "ip_address": "203.0.113.101",
+        "nameservers": [
+          "ns1.shop-a.test",
+          "ns2.shop-a.test"
+        ],
+        "note": "Bulk registration batch via FastCheap Domains Ltd"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.160916",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "new-bakery-orders.test": {
+    "domain": "new-bakery-orders.test",
+    "registrar": "GoDaddy India Sim LLC",
+    "created_date": "2026-12-02",
+    "expiry_date": "2028-12-02",
+    "domain_age_days": 12,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@godaddy-sim.test",
+    "legal_email": "legal@new-bakery-orders.test",
+    "dns_records": {
+      "A": [
+        "192.0.2.88"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.bakeryhost.test",
+        "ns2.bakeryhost.test"
+      ],
+      "MX": [
+        "10 mail.new-bakery-orders.test"
+      ],
+      "TXT": [
+        "v=spf1 mx -all"
+      ]
+    },
+    "nameservers": [
+      "ns1.bakeryhost.test",
+      "ns2.bakeryhost.test"
+    ],
+    "mx_records": [
+      "10 mail.new-bakery-orders.test"
+    ],
+    "txt_records": [
+      "v=spf1 mx -all"
+    ],
+    "aaaa_records": [],
+    "ip_address": "192.0.2.88",
+    "asn": "AS64499",
+    "hosting_provider": "Chennai Local Cloud Host",
+    "cdn_proxy": false,
+    "privacy_protected": false,
+    "ssl_issuer": "DigiCert Standard Sim CA",
+    "ssl_valid_from": "2026-12-02",
+    "ssl_valid_to": "2027-12-02",
+    "ssl_valid": true,
+    "ssl_serial": "0xEE9902",
+    "ssl_fingerprint": "SHA256:EE:99:02:03:04:05",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "ip_address": "192.0.2.88",
+        "nameservers": [
+          "ns1.bakeryhost.test",
+          "ns2.bakeryhost.test"
+        ],
+        "note": "Newly launched legitimate local bakery ordering site"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.251064",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "nonexistent-site.test": {
+    "domain": "nonexistent-site.test",
+    "registrar": "Unregistered (NXDOMAIN)",
+    "created_date": null,
+    "expiry_date": null,
+    "domain_age_days": null,
+    "is_newly_registered": false,
+    "status": "NXDOMAIN",
+    "abuse_email": null,
+    "legal_email": null,
+    "dns_records": {
+      "A": [],
+      "AAAA": [],
+      "NS": [],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": null,
+    "asn": null,
+    "hosting_provider": null,
+    "cdn_proxy": false,
+    "privacy_protected": false,
+    "ssl_issuer": null,
+    "ssl_valid_from": null,
+    "ssl_valid_to": null,
+    "ssl_valid": false,
+    "ssl_serial": null,
+    "ssl_fingerprint": null,
+    "history": [],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.330887",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "protected-site.test": {
+    "domain": "protected-site.test",
+    "registrar": "Standard Domains Corp",
+    "created_date": "2025-07-10",
+    "expiry_date": "2027-07-10",
+    "domain_age_days": 522,
+    "is_newly_registered": false,
+    "status": "ok",
+    "abuse_email": "abuse@standarddomains.test",
+    "legal_email": "legal@standarddomains.test",
+    "dns_records": {
+      "A": [
+        "104.21.10.10"
+      ],
+      "AAAA": [
+        "2606:4700:3030::6815:0a0a"
+      ],
+      "NS": [
+        "ns1.cloudflare.com",
+        "ns2.cloudflare.com"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.cloudflare.com",
+      "ns2.cloudflare.com"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [
+      "2606:4700:3030::6815:0a0a"
+    ],
+    "ip_address": "104.21.10.10",
+    "asn": "AS13335",
+    "hosting_provider": "Cloudflare, Inc.",
+    "cdn_proxy": true,
+    "privacy_protected": true,
+    "ssl_issuer": "Cloudflare Sim ECC CA",
+    "ssl_valid_from": "2026-09-01",
+    "ssl_valid_to": "2027-09-01",
+    "ssl_valid": true,
+    "ssl_serial": "0x7700F1",
+    "ssl_fingerprint": "SHA256:77:AA:88:BB:99:01",
+    "history": [
+      {
+        "date": "2025-07-10",
+        "ip_address": "104.21.10.10",
+        "nameservers": [
+          "ns1.cloudflare.com",
+          "ns2.cloudflare.com"
+        ],
+        "note": "Behind shared Cloudflare CDN proxy (stoplisted for correlation)"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.411619",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "quickjobs-hiring.test": {
+    "domain": "quickjobs-hiring.test",
+    "registrar": "BulletReg International",
+    "created_date": "2026-10-18",
+    "expiry_date": "2027-10-18",
+    "domain_age_days": 57,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@bulletreg.test",
+    "legal_email": "legal@bulletreg.test",
+    "dns_records": {
+      "A": [
+        "198.51.100.44"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.jobhost-a.test",
+        "ns2.jobhost-a.test"
+      ],
+      "MX": [
+        "10 mx.quickjobs-hiring.test"
+      ],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.jobhost-a.test",
+      "ns2.jobhost-a.test"
+    ],
+    "mx_records": [
+      "10 mx.quickjobs-hiring.test"
+    ],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "198.51.100.44",
+    "asn": "AS64512",
+    "hosting_provider": "BulletHost Solutions",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "cPanel Sim CA",
+    "ssl_valid_from": "2026-10-19",
+    "ssl_valid_to": "2027-01-17",
+    "ssl_valid": true,
+    "ssl_serial": "0x3300E1",
+    "ssl_fingerprint": "SHA256:33:EE:44:FF:30:01",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-a.test",
+          "ns2.jobhost-a.test"
+        ],
+        "note": "Co-hosted on BulletHost 198.51.100.44"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.495865",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "sbi-kyc-update.test": {
+    "domain": "sbi-kyc-update.test",
+    "registrar": "DeltaNames Registrar",
+    "created_date": "2026-12-07",
+    "expiry_date": "2027-12-07",
+    "domain_age_days": 7,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@deltanames.test",
+    "legal_email": "legal@deltanames.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.83"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.phish-edge-3.test",
+        "ns2.phish-edge-3.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.phish-edge-3.test",
+      "ns2.phish-edge-3.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.83",
+    "asn": "AS64522",
+    "hosting_provider": "HarborCloud",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "ZeroSSL Sim CA",
+    "ssl_valid_from": "2026-12-08",
+    "ssl_valid_to": "2027-03-08",
+    "ssl_valid": true,
+    "ssl_serial": "0x9F44A1B2C3D4",
+    "ssl_fingerprint": "SHA256:9F:44:A1:B2:C3:D4:E5:F6",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "ip_address": "203.0.113.83",
+        "nameservers": [
+          "ns1.phish-edge-3.test",
+          "ns2.phish-edge-3.test"
+        ],
+        "note": "Shares ZeroSSL Sim CA cert serial 0x9F44A1B2C3D4 across bank phishing kit"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.586919",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "shortlink.test": {
+    "domain": "shortlink.test",
+    "registrar": "QuickLink Domains Pte",
+    "created_date": "2026-11-12",
+    "expiry_date": "2027-11-12",
+    "domain_age_days": 32,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@quicklink-reg.test",
+    "legal_email": "legal@quicklink-reg.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.45"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.quicklink-dns.test",
+        "ns2.quicklink-dns.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.quicklink-dns.test",
+      "ns2.quicklink-dns.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.45",
+    "asn": "AS64515",
+    "hosting_provider": "RelayNet Proxy Ltd",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Let's Encrypt Sim R3",
+    "ssl_valid_from": "2026-11-12",
+    "ssl_valid_to": "2027-02-10",
+    "ssl_valid": true,
+    "ssl_serial": "0x2200D1",
+    "ssl_fingerprint": "SHA256:22:CC:33:DD:20:01",
+    "history": [
+      {
+        "date": "2026-11-12",
+        "ip_address": "203.0.113.45",
+        "nameservers": [
+          "ns1.quicklink-dns.test",
+          "ns2.quicklink-dns.test"
+        ],
+        "note": "Shortlink redirector provisioned pointing to invest-example.test"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.663475",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "slow-site.test": {
+    "domain": "slow-site.test",
+    "registrar": "BudgetNames Co",
+    "created_date": "2026-09-02",
+    "expiry_date": "2027-09-02",
+    "domain_age_days": 103,
+    "is_newly_registered": false,
+    "status": "ok",
+    "abuse_email": "abuse@budgetnames.test",
+    "legal_email": "legal@budgetnames.test",
+    "dns_records": {
+      "A": [
+        "203.0.113.150"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.slowhost.test",
+        "ns2.slowhost.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.slowhost.test",
+      "ns2.slowhost.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "203.0.113.150",
+    "asn": "AS64540",
+    "hosting_provider": "Unstable VPS",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "Self-Signed Sim CA",
+    "ssl_valid_from": "2026-09-02",
+    "ssl_valid_to": "2026-12-01",
+    "ssl_valid": false,
+    "ssl_serial": "0x880011",
+    "ssl_fingerprint": "SHA256:88:00:11:22:33:44",
+    "history": [],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.743951",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "tn-govt-jobs-portal.test": {
+    "domain": "tn-govt-jobs-portal.test",
+    "registrar": "SkyPort Domains",
+    "created_date": "2026-10-10",
+    "expiry_date": "2027-10-10",
+    "domain_age_days": 65,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@skyport.test",
+    "legal_email": "legal@skyport.test",
+    "dns_records": {
+      "A": [
+        "198.51.100.44"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.jobhost-b.test",
+        "ns2.jobhost-b.test"
+      ],
+      "MX": [
+        "10 mail.tn-govt-jobs-portal.test"
+      ],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.jobhost-b.test",
+      "ns2.jobhost-b.test"
+    ],
+    "mx_records": [
+      "10 mail.tn-govt-jobs-portal.test"
+    ],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "198.51.100.44",
+    "asn": "AS64512",
+    "hosting_provider": "BulletHost Solutions",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "cPanel Sim CA",
+    "ssl_valid_from": "2026-10-11",
+    "ssl_valid_to": "2027-01-09",
+    "ssl_valid": true,
+    "ssl_serial": "0x3300E2",
+    "ssl_fingerprint": "SHA256:33:EE:44:FF:30:02",
+    "history": [
+      {
+        "date": "2026-10-10",
+        "ip_address": "198.51.100.40",
+        "nameservers": [
+          "ns1.jobhost-b.test",
+          "ns2.jobhost-b.test"
+        ],
+        "note": "Initial A record 198.51.100.40"
+      },
+      {
+        "date": "2026-11-01",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-b.test",
+          "ns2.jobhost-b.test"
+        ],
+        "note": "Moved to shared server 198.51.100.44"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.815871",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  },
+  "tnjobs-apply.test": {
+    "domain": "tnjobs-apply.test",
+    "registrar": "NovaName Registry",
+    "created_date": "2026-10-29",
+    "expiry_date": "2027-10-29",
+    "domain_age_days": 46,
+    "is_newly_registered": true,
+    "status": "ok",
+    "abuse_email": "abuse@novaname.test",
+    "legal_email": "legal@novaname.test",
+    "dns_records": {
+      "A": [
+        "198.51.100.44"
+      ],
+      "AAAA": [],
+      "NS": [
+        "ns1.jobhost-c.test",
+        "ns2.jobhost-c.test"
+      ],
+      "MX": [],
+      "TXT": []
+    },
+    "nameservers": [
+      "ns1.jobhost-c.test",
+      "ns2.jobhost-c.test"
+    ],
+    "mx_records": [],
+    "txt_records": [],
+    "aaaa_records": [],
+    "ip_address": "198.51.100.44",
+    "asn": "AS64512",
+    "hosting_provider": "BulletHost Solutions",
+    "cdn_proxy": false,
+    "privacy_protected": true,
+    "ssl_issuer": "cPanel Sim CA",
+    "ssl_valid_from": "2026-10-30",
+    "ssl_valid_to": "2027-01-28",
+    "ssl_valid": true,
+    "ssl_serial": "0x3300E3",
+    "ssl_fingerprint": "SHA256:33:EE:44:FF:30:03",
+    "history": [
+      {
+        "date": "2026-10-29",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-c.test",
+          "ns2.jobhost-c.test"
+        ],
+        "note": "Hosted on shared BulletHost IP 198.51.100.44"
+      }
+    ],
+    "source": "Simulated Fixture (data/intel_fixtures.json)",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "lookup_mode": "fixture",
+    "retrieved_at": "2026-12-15 13:42:44.894545",
+    "recommendation_notice": "Automated intelligence indicator \u2014 requires verification."
+  }
+}

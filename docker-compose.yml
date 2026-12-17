@@ -1,0 +1,128 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cybertrace-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cybertrace}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cybertrace_dev_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-cybertrace}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cybertrace} -d ${POSTGRES_DB:-cybertrace}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: cybertrace-backend
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql+asyncpg://cybertrace:cybertrace_dev_pass@postgres:5432/cybertrace}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
+      EVIDENCE_DIR: /app/evidence_data
+      CONFIG_DIR: /app/config
+      DATA_DIR: /app/data
+      OFFLINE_MODE: ${OFFLINE_MODE:-true}
+      SCANNER_URL: ${SCANNER_URL:-http://scanner:8001}
+      SCANNER_TIMEOUT_SECONDS: ${SCANNER_TIMEOUT_SECONDS:-15}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config:/app/config
+      - ./data:/app/data
+      - evidence_data:/app/evidence_data
+    networks:
+      - app_net
+      - scanner_net
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  scanner:
+    build:
+      context: ./scanner
+      dockerfile: Dockerfile
+    container_name: cybertrace-scanner
+    environment:
+      MOCK_SITES_HOST: mock-sites
+      MOCK_SITES_PORT: "80"
+      MOCK_SITES_HTTP_FALLBACK: "true"
+    expose:
+      - "8001"
+    networks:
+      - scanner_net
+    read_only: false
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mock-sites:
+    build:
+      context: ./mock-sites
+      dockerfile: Dockerfile
+    container_name: cybertrace-mock-sites
+    profiles: ["testsites"]
+    expose:
+      - "80"
+    networks:
+      - scanner_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    container_name: cybertrace-frontend
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    networks:
+      - app_net
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: cybertrace-ollama
+    profiles: ["llm"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - app_net
+
+networks:
+  app_net:
+    driver: bridge
+  scanner_net:
+    driver: bridge
+    internal: true
+
+volumes:
+  postgres_data:
+  evidence_data:
+  ollama_data:

@@ -1,0 +1,148 @@
+version: '1.0'
+thresholds:
+  low_max: 24.0
+  medium_max: 49.0
+  high_max: 74.0
+  critical_min: 75.0
+rules:
+- id: rr_recently_registered
+  category: domain_infrastructure
+  description: Recently registered domain (< 90 days old).
+  weight: 18.0
+  condition: domain_age_days < 90
+  applicable_when: domain_age_days is not None
+- id: rr_privacy_protected
+  category: domain_infrastructure
+  description: WHOIS/RDAP registrant identity is privacy-protected or masked.
+  weight: 8.0
+  condition: privacy_protected == True
+  applicable_when: has_domain_intel == True
+- id: rr_lookalike_typosquat
+  category: domain_infrastructure
+  description: Domain mimics a protected brand or known domain via look-alike/homoglyph/typosquatting.
+  weight: 22.0
+  condition: is_lookalike == True
+  applicable_when: has_domain == True
+- id: rr_suspicious_shared_infra
+  category: domain_infrastructure
+  description: Shares non-CDN IP, nameserver, SSL certificate, or registrar batch
+    with other flagged domains.
+  weight: 14.0
+  condition: shared_infra_edge_count > 0
+  applicable_when: shared_infra_edge_count > 0 or previous_complaint_count >= 1
+- id: rr_blacklist_match
+  category: domain_infrastructure
+  description: Domain matches local blacklist or threat-intelligence watchlist (weighted
+    flag, never automatic Critical).
+  weight: 20.0
+  condition: blacklist_status in ['Confirmed Blacklisted', 'Reported', 'Suspected']
+  applicable_when: blacklist_status in ['Confirmed Blacklisted', 'Reported', 'Suspected']
+    or (domain_age_days is not None and domain_age_days >= 30)
+- id: rr_suspicious_ssl
+  category: domain_infrastructure
+  description: Missing, expired, invalid, or self-signed SSL/TLS certificate.
+  weight: 12.0
+  condition: ssl_valid == False
+  applicable_when: has_domain_intel == True and domain_status != 'NXDOMAIN'
+- id: rr_frequent_dns_ip_changes
+  category: domain_infrastructure
+  description: Historical DNS/IP rotation observed across records.
+  weight: 10.0
+  condition: dns_history_changes >= 2
+  applicable_when: dns_history_changes >= 2 or (domain_age_days is not None and domain_age_days
+    >= 30)
+- id: rr_unrealistic_offers
+  category: content
+  description: Promises unrealistic offers, guaranteed returns, or extreme discounts
+    (80-90% off).
+  weight: 18.0
+  condition: has_unrealistic_claims == True
+  applicable_when: scan_succeeded == True
+- id: rr_urgent_payment_demands
+  category: content
+  description: Uses urgency countdown timers, flash expiry, or account-suspension
+    threats.
+  weight: 15.0
+  condition: has_urgency_cues == True
+  applicable_when: scan_succeeded == True
+- id: rr_fake_govt_financial_identity
+  category: content
+  description: Claims government, banking, or regulated financial identity on an unverified
+    domain.
+  weight: 22.0
+  condition: fake_govt_or_bank_identity == True
+  applicable_when: scan_succeeded == True
+- id: rr_sensitive_info_requests
+  category: content
+  description: Requests sensitive credentials (ATM PIN, OTP, CVV, PAN, or card number)
+    outside official portals.
+  weight: 22.0
+  condition: requests_sensitive_info == True
+  applicable_when: scan_succeeded == True
+- id: rr_fake_contact_details
+  category: content
+  description: Relies on unverified chat-only handles (Telegram/WhatsApp) or suspicious
+    contact email mismatch.
+  weight: 10.0
+  condition: suspicious_contact_details == True
+  applicable_when: scan_succeeded == True
+- id: rr_fake_login_credential_page
+  category: content
+  description: Renders login/password credential harvesting form on an untrusted or
+    look-alike domain.
+  weight: 20.0
+  condition: has_login_form_suspicious == True
+  applicable_when: scan_succeeded == True
+- id: rr_inconsistent_branding
+  category: content
+  description: Branding claims conflict with domain name, contact email, or payment
+    handle.
+  weight: 14.0
+  condition: inconsistent_branding == True
+  applicable_when: scan_succeeded == True
+- id: rr_suspicious_redirects
+  category: content
+  description: Uses multi-hop or cross-domain HTTP redirects to reach final landing
+    page.
+  weight: 14.0
+  condition: redirect_hop_count >= 2 or cross_domain_redirect == True
+  applicable_when: has_scan == True
+- id: rr_similar_content_reported
+  category: content
+  description: Page content/template closely matches previously reported scam portals.
+  weight: 12.0
+  condition: content_similar_to_reported == True
+  applicable_when: scan_succeeded == True
+- id: rr_payment_red_flags
+  category: payment
+  description: Module 5 payment analysis triggered weighted payment red flags.
+  weight: 22.0
+  condition: payment_risk_percentage >= 25
+  applicable_when: has_payment_surface == True
+- id: rr_repeated_payment_identifiers
+  category: payment
+  description: UPI or payment handle repeated across multiple NCRP complaints.
+  weight: 18.0
+  condition: repeated_upi_complaints >= 2
+  applicable_when: has_payment_ids == True and previous_complaint_count >= 1
+- id: rr_previous_complaints
+  category: correlation
+  description: Domain or indicator appears in previous NCRP complaints.
+  weight: 16.0
+  condition: previous_complaint_count >= 1
+  applicable_when: previous_complaint_count >= 1 or (domain_age_days is not None and
+    domain_age_days >= 30)
+- id: rr_previous_takedown_action
+  category: correlation
+  description: Prior blocking or Section 79(3)(b) takedown action recorded.
+  weight: 16.0
+  condition: has_previous_takedown == True
+  applicable_when: has_previous_takedown == True or previous_complaint_count >= 1
+- id: rr_malicious_infra_association
+  category: correlation
+  description: Associated via infrastructure/redirects with a blacklisted or reported
+    domain.
+  weight: 18.0
+  condition: linked_to_blacklisted_infra == True
+  applicable_when: linked_to_blacklisted_infra == True or shared_infra_edge_count
+    > 0

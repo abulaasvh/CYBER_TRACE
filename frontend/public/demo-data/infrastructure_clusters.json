@@ -1,0 +1,121 @@
+{
+  "clusters": [
+    {
+      "id": 5,
+      "name": "INFRA-01",
+      "cluster_kind": "infrastructure_cluster",
+      "summary": "Infrastructure cluster linking 4 domain(s) (apex-invest-tn.test, invest-example.test, invest-examples.test, shortlink.test) via redirect or page link, shared nameserver.",
+      "cluster_score": 3.25,
+      "domains": [
+        "apex-invest-tn.test",
+        "invest-example.test",
+        "invest-examples.test",
+        "shortlink.test"
+      ],
+      "complaint_count": 35,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "shared_reasons": [
+        "redirect_or_page_link",
+        "shared_nameserver"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "INFRA-02",
+      "cluster_kind": "infrastructure_cluster",
+      "summary": "Infrastructure cluster linking 4 domain(s) (fresh-crypto-bonus.test, icic1-verify-secure.test, icici-verify-secure.test, sbi-kyc-update.test) via shared registrar pattern, shared ssl cert.",
+      "cluster_score": 3.9,
+      "domains": [
+        "fresh-crypto-bonus.test",
+        "icic1-verify-secure.test",
+        "icici-verify-secure.test",
+        "sbi-kyc-update.test"
+      ],
+      "complaint_count": 30,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "shared_reasons": [
+        "shared_registrar_pattern",
+        "shared_ssl_cert"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "INFRA-03",
+      "cluster_kind": "infrastructure_cluster",
+      "summary": "Infrastructure cluster linking 3 domain(s) (chennai-megadeals.test, madurai-megadeals.test, mega-deals-shop.test) via shared registrar pattern.",
+      "cluster_score": 2.1,
+      "domains": [
+        "chennai-megadeals.test",
+        "madurai-megadeals.test",
+        "mega-deals-shop.test"
+      ],
+      "complaint_count": 25,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "shared_reasons": [
+        "shared_registrar_pattern"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "INFRA-04",
+      "cluster_kind": "infrastructure_cluster",
+      "summary": "Infrastructure cluster linking 3 domain(s) (quickjobs-hiring.test, tn-govt-jobs-portal.test, tnjobs-apply.test) via shared ip.",
+      "cluster_score": 2.55,
+      "domains": [
+        "quickjobs-hiring.test",
+        "tn-govt-jobs-portal.test",
+        "tnjobs-apply.test"
+      ],
+      "complaint_count": 30,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "shared_reasons": [
+        "shared_ip"
+      ]
+    }
+  ],
+  "total_clusters": 4,
+  "edge_count": 16,
+  "additional_domains_linked": 4,
+  "additional_complaints_linked": 0,
+  "stoplisted_cdn_skips": [
+    "IP 104.21.10.10 (Cloudflare, Inc.)",
+    "NS ns1.cloudflare.com",
+    "NS ns2.cloudflare.com"
+  ]
+}

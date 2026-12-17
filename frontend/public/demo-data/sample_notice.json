@@ -1,0 +1,174 @@
+{
+  "id": 1,
+  "assessment_id": 6,
+  "domain": "invest-example.test",
+  "verified_category": "Fake Investment",
+  "intermediary": "Example Domain Registrar & Hosting Pvt Ltd (Placeholder)",
+  "format": "pdf",
+  "file_sha256": "09d07a40fb73b40ca7a820876572075b990d930f519f6ef8d83ad5e30cab5f6f",
+  "evidence_sha256": "59e5bd586772099314e7fa32286a6f485faf0fe173ba72f49d3b485697e34155",
+  "confirmed_flags_json": [
+    {
+      "id": "rr_recently_registered",
+      "category": "domain_infrastructure",
+      "description": "Recently registered domain (< 90 days old).",
+      "weight": 18.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Recently registered domain (< 90 days old). (condition: domain_age_days < 90)",
+      "evidence_ref": "/domains/invest-example.test/intel"
+    },
+    {
+      "id": "rr_privacy_protected",
+      "category": "domain_infrastructure",
+      "description": "WHOIS/RDAP registrant identity is privacy-protected or masked.",
+      "weight": 8.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: WHOIS/RDAP registrant identity is privacy-protected or masked. (condition: privacy_protected == True)",
+      "evidence_ref": "/domains/invest-example.test/intel"
+    },
+    {
+      "id": "rr_suspicious_shared_infra",
+      "category": "domain_infrastructure",
+      "description": "Shares non-CDN IP, nameserver, SSL certificate, or registrar batch with other flagged domains.",
+      "weight": 14.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Shares non-CDN IP, nameserver, SSL certificate, or registrar batch with other flagged domains. (condition: shared_infra_edge_count > 0)",
+      "evidence_ref": "/domains/invest-example.test/intel"
+    },
+    {
+      "id": "rr_blacklist_match",
+      "category": "domain_infrastructure",
+      "description": "Domain matches local blacklist or threat-intelligence watchlist (weighted flag, never automatic Critical).",
+      "weight": 20.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Domain matches local blacklist or threat-intelligence watchlist (weighted flag, never automatic Critical). (condition: blacklist_status in ['Confirmed Blacklisted', 'Reported', 'Suspected'])",
+      "evidence_ref": "/domains/invest-example.test/intel"
+    },
+    {
+      "id": "rr_frequent_dns_ip_changes",
+      "category": "domain_infrastructure",
+      "description": "Historical DNS/IP rotation observed across records.",
+      "weight": 10.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Historical DNS/IP rotation observed across records. (condition: dns_history_changes >= 2)",
+      "evidence_ref": "/domains/invest-example.test/intel"
+    },
+    {
+      "id": "rr_unrealistic_offers",
+      "category": "content",
+      "description": "Promises unrealistic offers, guaranteed returns, or extreme discounts (80-90% off).",
+      "weight": 18.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Promises unrealistic offers, guaranteed returns, or extreme discounts (80-90% off). (condition: has_unrealistic_claims == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_urgent_payment_demands",
+      "category": "content",
+      "description": "Uses urgency countdown timers, flash expiry, or account-suspension threats.",
+      "weight": 15.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Uses urgency countdown timers, flash expiry, or account-suspension threats. (condition: has_urgency_cues == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_fake_contact_details",
+      "category": "content",
+      "description": "Relies on unverified chat-only handles (Telegram/WhatsApp) or suspicious contact email mismatch.",
+      "weight": 10.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Relies on unverified chat-only handles (Telegram/WhatsApp) or suspicious contact email mismatch. (condition: suspicious_contact_details == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_fake_login_credential_page",
+      "category": "content",
+      "description": "Renders login/password credential harvesting form on an untrusted or look-alike domain.",
+      "weight": 20.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Renders login/password credential harvesting form on an untrusted or look-alike domain. (condition: has_login_form_suspicious == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_inconsistent_branding",
+      "category": "content",
+      "description": "Branding claims conflict with domain name, contact email, or payment handle.",
+      "weight": 14.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Branding claims conflict with domain name, contact email, or payment handle. (condition: inconsistent_branding == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_suspicious_redirects",
+      "category": "content",
+      "description": "Uses multi-hop or cross-domain HTTP redirects to reach final landing page.",
+      "weight": 14.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Uses multi-hop or cross-domain HTTP redirects to reach final landing page. (condition: redirect_hop_count >= 2 or cross_domain_redirect == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_similar_content_reported",
+      "category": "content",
+      "description": "Page content/template closely matches previously reported scam portals.",
+      "weight": 12.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Page content/template closely matches previously reported scam portals. (condition: content_similar_to_reported == True)",
+      "evidence_ref": "/investigation?scan_id=7"
+    },
+    {
+      "id": "rr_payment_red_flags",
+      "category": "payment",
+      "description": "Module 5 payment analysis triggered weighted payment red flags.",
+      "weight": 22.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Module 5 payment analysis triggered weighted payment red flags. (condition: payment_risk_percentage >= 25)",
+      "evidence_ref": "/scans/7/payment"
+    },
+    {
+      "id": "rr_repeated_payment_identifiers",
+      "category": "payment",
+      "description": "UPI or payment handle repeated across multiple NCRP complaints.",
+      "weight": 18.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: UPI or payment handle repeated across multiple NCRP complaints. (condition: repeated_upi_complaints >= 2)",
+      "evidence_ref": "/scans/7/payment"
+    },
+    {
+      "id": "rr_previous_complaints",
+      "category": "correlation",
+      "description": "Domain or indicator appears in previous NCRP complaints.",
+      "weight": 16.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Domain or indicator appears in previous NCRP complaints. (condition: previous_complaint_count >= 1)",
+      "evidence_ref": "/domains/invest-example.test/blacklist"
+    },
+    {
+      "id": "rr_malicious_infra_association",
+      "category": "correlation",
+      "description": "Associated via infrastructure/redirects with a blacklisted or reported domain.",
+      "weight": 18.0,
+      "applicable": true,
+      "triggered": true,
+      "reason": "Triggered: Associated via infrastructure/redirects with a blacklisted or reported domain. (condition: linked_to_blacklisted_infra == True)",
+      "evidence_ref": "/domains/invest-example.test/blacklist"
+    }
+  ],
+  "generated_by": "DSP Supervisor",
+  "created_at": "2026-12-15T13:42:51.788190"
+}

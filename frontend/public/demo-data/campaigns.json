@@ -1,0 +1,810 @@
+{
+  "campaigns": [
+    {
+      "id": 1,
+      "name": "CAMP-01",
+      "summary": "Clustered 35 complaints across 8 TN district(s) via payment_id 'sample@upi' (18 complaints), payment_id 'apex.wealth@upi' (17 complaints), domain 'invest-example.test' (13 complaints).",
+      "cluster_score": 113.39,
+      "indicator_count": 13,
+      "complaint_count": 35,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "member_complaint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "member_complaint_refs": [
+        "TN-2026-001",
+        "TN-2026-002",
+        "TN-2026-003",
+        "TN-2026-004",
+        "TN-2026-005",
+        "TN-2026-006",
+        "TN-2026-007",
+        "TN-2026-008",
+        "TN-2026-009",
+        "TN-2026-010",
+        "TN-2026-011",
+        "TN-2026-012",
+        "TN-2026-013",
+        "TN-2026-014",
+        "TN-2026-015",
+        "TN-2026-016",
+        "TN-2026-017",
+        "TN-2026-018",
+        "TN-2026-019",
+        "TN-2026-020",
+        "TN-2026-021",
+        "TN-2026-022",
+        "TN-2026-023",
+        "TN-2026-024",
+        "TN-2026-025",
+        "TN-2026-026",
+        "TN-2026-027",
+        "TN-2026-028",
+        "TN-2026-029",
+        "TN-2026-030",
+        "TN-2026-031",
+        "TN-2026-032",
+        "TN-2026-033",
+        "TN-2026-034",
+        "TN-2026-035"
+      ],
+      "shared_indicators": [
+        {
+          "indicator_type": "payment_id",
+          "normalized_value": "sample@upi",
+          "complaint_count": 18,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        },
+        {
+          "indicator_type": "payment_id",
+          "normalized_value": "apex.wealth@upi",
+          "complaint_count": 17,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "invest-example.test",
+          "complaint_count": 13,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://invest-example.test",
+          "complaint_count": 13,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "handle",
+          "normalized_value": "t.me/tn_wealth_vip",
+          "complaint_count": 12,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "apex-invest-tn.test",
+          "complaint_count": 11,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "invest-examples.test",
+          "complaint_count": 11,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "handle",
+          "normalized_value": "wa.me/919840011001",
+          "complaint_count": 11,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://apex-invest-tn.test",
+          "complaint_count": 11,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://invest-examples.test",
+          "complaint_count": 11,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "email",
+          "normalized_value": "support@apex-invest-tn.test",
+          "complaint_count": 4,
+          "districts": [
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "indicator_type": "email",
+          "normalized_value": "support@invest-example.test",
+          "complaint_count": 4,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "email",
+          "normalized_value": "support@invest-examples.test",
+          "complaint_count": 4,
+          "districts": [
+            "Erode",
+            "Salem",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        }
+      ],
+      "created_at": "2026-12-15T13:42:19.425796"
+    },
+    {
+      "id": 2,
+      "name": "CAMP-02",
+      "summary": "Clustered 30 complaints across 8 TN district(s) via payment_id 'tnjobs.hr@okaxis' (30 complaints), domain 'tn-govt-jobs-portal.test' (15 complaints), domain 'tnjobs-apply.test' (15 complaints).",
+      "cluster_score": 106.5,
+      "indicator_count": 8,
+      "complaint_count": 30,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "member_complaint_ids": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "member_complaint_refs": [
+        "TN-2026-036",
+        "TN-2026-037",
+        "TN-2026-038",
+        "TN-2026-039",
+        "TN-2026-040",
+        "TN-2026-041",
+        "TN-2026-042",
+        "TN-2026-043",
+        "TN-2026-044",
+        "TN-2026-045",
+        "TN-2026-046",
+        "TN-2026-047",
+        "TN-2026-048",
+        "TN-2026-049",
+        "TN-2026-050",
+        "TN-2026-051",
+        "TN-2026-052",
+        "TN-2026-053",
+        "TN-2026-054",
+        "TN-2026-055",
+        "TN-2026-056",
+        "TN-2026-057",
+        "TN-2026-058",
+        "TN-2026-059",
+        "TN-2026-060",
+        "TN-2026-061",
+        "TN-2026-062",
+        "TN-2026-063",
+        "TN-2026-064",
+        "TN-2026-065"
+      ],
+      "shared_indicators": [
+        {
+          "indicator_type": "payment_id",
+          "normalized_value": "tnjobs.hr@okaxis",
+          "complaint_count": 30,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "tn-govt-jobs-portal.test",
+          "complaint_count": 15,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "tnjobs-apply.test",
+          "complaint_count": 15,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "email",
+          "normalized_value": "hr@tn-govt-jobs-portal.test",
+          "complaint_count": 15,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "handle",
+          "normalized_value": "wa.me/919840022002",
+          "complaint_count": 15,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "phone",
+          "normalized_value": "+919840022002",
+          "complaint_count": 15,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://tn-govt-jobs-portal.test",
+          "complaint_count": 15,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://tnjobs-apply.test",
+          "complaint_count": 15,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        }
+      ],
+      "created_at": "2026-12-15T13:42:19.427516"
+    },
+    {
+      "id": 3,
+      "name": "CAMP-03",
+      "summary": "Clustered 30 complaints across 8 TN district(s) via phone '+919840033003' (20 complaints), domain 'icic1-verify-secure.test' (10 complaints), domain 'icici-verify-secure.test' (10 complaints).",
+      "cluster_score": 69.32,
+      "indicator_count": 8,
+      "complaint_count": 30,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "member_complaint_ids": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "member_complaint_refs": [
+        "TN-2026-066",
+        "TN-2026-067",
+        "TN-2026-068",
+        "TN-2026-069",
+        "TN-2026-070",
+        "TN-2026-071",
+        "TN-2026-072",
+        "TN-2026-073",
+        "TN-2026-074",
+        "TN-2026-075",
+        "TN-2026-076",
+        "TN-2026-077",
+        "TN-2026-078",
+        "TN-2026-079",
+        "TN-2026-080",
+        "TN-2026-081",
+        "TN-2026-082",
+        "TN-2026-083",
+        "TN-2026-084",
+        "TN-2026-085",
+        "TN-2026-086",
+        "TN-2026-087",
+        "TN-2026-088",
+        "TN-2026-089",
+        "TN-2026-090",
+        "TN-2026-091",
+        "TN-2026-092",
+        "TN-2026-093",
+        "TN-2026-094",
+        "TN-2026-095"
+      ],
+      "shared_indicators": [
+        {
+          "indicator_type": "phone",
+          "normalized_value": "+919840033003",
+          "complaint_count": 20,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "icic1-verify-secure.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "icici-verify-secure.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "sbi-kyc-update.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "email",
+          "normalized_value": "alerts@icici-verify-secure.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://icic1-verify-secure.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://icici-verify-secure.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://sbi-kyc-update.test",
+          "complaint_count": 10,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        }
+      ],
+      "created_at": "2026-12-15T13:42:19.428695"
+    },
+    {
+      "id": 4,
+      "name": "CAMP-04",
+      "summary": "Clustered 25 complaints across 8 TN district(s) via payment_id 'megadeals.pay@ybl' (25 complaints), domain 'chennai-megadeals.test' (13 complaints), handle '@chennai_megadeals_official' (13 complaints).",
+      "cluster_score": 80.0,
+      "indicator_count": 7,
+      "complaint_count": 25,
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Erode",
+        "Madurai",
+        "Salem",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "member_complaint_ids": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "member_complaint_refs": [
+        "TN-2026-096",
+        "TN-2026-097",
+        "TN-2026-098",
+        "TN-2026-099",
+        "TN-2026-100",
+        "TN-2026-101",
+        "TN-2026-102",
+        "TN-2026-103",
+        "TN-2026-104",
+        "TN-2026-105",
+        "TN-2026-106",
+        "TN-2026-107",
+        "TN-2026-108",
+        "TN-2026-109",
+        "TN-2026-110",
+        "TN-2026-111",
+        "TN-2026-112",
+        "TN-2026-113",
+        "TN-2026-114",
+        "TN-2026-115",
+        "TN-2026-116",
+        "TN-2026-117",
+        "TN-2026-118",
+        "TN-2026-119",
+        "TN-2026-120"
+      ],
+      "shared_indicators": [
+        {
+          "indicator_type": "payment_id",
+          "normalized_value": "megadeals.pay@ybl",
+          "complaint_count": 25,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Erode",
+            "Madurai",
+            "Salem",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "chennai-megadeals.test",
+          "complaint_count": 13,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "handle",
+          "normalized_value": "@chennai_megadeals_official",
+          "complaint_count": 13,
+          "districts": [
+            "Chennai",
+            "Coimbatore",
+            "Salem",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://chennai-megadeals.test",
+          "complaint_count": 13,
+          "districts": [
+            "Coimbatore",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "domain",
+          "normalized_value": "madurai-megadeals.test",
+          "complaint_count": 12,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        },
+        {
+          "indicator_type": "handle",
+          "normalized_value": "wa.me/919840011223",
+          "complaint_count": 12,
+          "districts": [
+            "Erode",
+            "Madurai",
+            "Tiruchirappalli",
+            "Vellore"
+          ]
+        },
+        {
+          "indicator_type": "url",
+          "normalized_value": "https://madurai-megadeals.test",
+          "complaint_count": 12,
+          "districts": [
+            "Chennai",
+            "Erode",
+            "Madurai",
+            "Salem"
+          ]
+        }
+      ],
+      "created_at": "2026-12-15T13:42:19.429877"
+    }
+  ],
+  "total": 4
+}

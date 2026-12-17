@@ -1,0 +1,1878 @@
+{
+  "1": {
+    "scan_id": 1,
+    "domain": "invest-example.test",
+    "payment_modes": [
+      "UPI",
+      "UPI QR"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "sample@upi"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 8,
+    "applicable_weight": 255.0,
+    "triggered_weight": 122.0,
+    "payment_risk_percentage": 47.8,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "UPI handle(s) sample@upi appear across 18 distinct complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Site claims institutional/corporate identity while collecting via personal UPI (sample@upi)."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Prepaid-only requirement combined with extreme 80-90% discount or guaranteed return claims."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment coordination relies on unregulated chat channels (Telegram/WhatsApp) or offshore wire."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 8 red flag(s) (weighted score 47.8%: 122.0/255.0). Primary drivers: Repeated UPI ID across multiple complaints; UPI handle inconsistent with claimed business; Payment details embedded in image or plain text; Unauthorised or mimicked payment gateway.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "3": {
+    "scan_id": 3,
+    "domain": "invest-examples.test",
+    "payment_modes": [
+      "UPI",
+      "UPI QR"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "apex.wealth@upi"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 8,
+    "applicable_weight": 255.0,
+    "triggered_weight": 122.0,
+    "payment_risk_percentage": 47.8,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "UPI handle(s) apex.wealth@upi appear across 17 distinct complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Site claims institutional/corporate identity while collecting via personal UPI (apex.wealth@upi)."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Prepaid-only requirement combined with extreme 80-90% discount or guaranteed return claims."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment coordination relies on unregulated chat channels (Telegram/WhatsApp) or offshore wire."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 8 red flag(s) (weighted score 47.8%: 122.0/255.0). Primary drivers: Repeated UPI ID across multiple complaints; UPI handle inconsistent with claimed business; Payment details embedded in image or plain text; Unauthorised or mimicked payment gateway.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "4": {
+    "scan_id": 4,
+    "domain": "icici-verify-secure.test",
+    "payment_modes": [
+      "Net Banking"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 4,
+    "applicable_weight": 255.0,
+    "triggered_weight": 64.0,
+    "payment_risk_percentage": 25.1,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No UPI ID repeated across multiple complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No mismatch between institutional claim and personal UPI observed."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw plain-text/image payment bypass detected."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No prepaid extreme-offer pattern detected."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Raw card/CVV inputs or ATM PIN/OTP fields collected directly on unverified domain."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No chat-only or international wire coordination observed."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 4 red flag(s) (weighted score 25.1%: 64.0/255.0). Primary drivers: Unauthorised or mimicked payment gateway; Anonymous payment / missing legal beneficiary name; Urgency countdown or threat paired with payment; Raw card, CVV, ATM PIN, or OTP credential harvesting.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "5": {
+    "scan_id": 5,
+    "domain": "quickjobs-hiring.test",
+    "payment_modes": [
+      "UPI"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "quickjobs.hr@okaxis"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 5,
+    "applicable_weight": 255.0,
+    "triggered_weight": 79.0,
+    "payment_risk_percentage": 31.0,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No UPI ID repeated across multiple complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Site claims institutional/corporate identity while collecting via personal UPI (quickjobs.hr@okaxis)."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Demands upfront registration or processing fee prior to promised benefit/payout."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No high-urgency payment pressure detected."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No prepaid extreme-offer pattern detected."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No chat-only or international wire coordination observed."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 5 red flag(s) (weighted score 31.0%: 79.0/255.0). Primary drivers: UPI handle inconsistent with claimed business; Payment details embedded in image or plain text; Advance registration or processing fee demanded; Unauthorised or mimicked payment gateway.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "6": {
+    "scan_id": 6,
+    "domain": "mega-deals-shop.test",
+    "payment_modes": [
+      "UPI",
+      "Bank Account Transfer",
+      "Card",
+      "Gift Card / Voucher"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "megadeals.pay@ybl"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 11,
+    "applicable_weight": 255.0,
+    "triggered_weight": 174.0,
+    "payment_risk_percentage": 68.2,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "UPI handle(s) megadeals.pay@ybl appear across 25 distinct complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Site claims institutional/corporate identity while collecting via personal UPI (megadeals.pay@ybl)."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Requests untraceable gift cards/vouchers (gift card, voucher)."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Direct bank transfer / IMPS / NEFT requested (bank transfer)."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Prepaid-only requirement combined with extreme 80-90% discount or guaranteed return claims."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Raw card/CVV inputs or ATM PIN/OTP fields collected directly on unverified domain."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment coordination relies on unregulated chat channels (Telegram/WhatsApp) or offshore wire."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 11 red flag(s) (weighted score 68.2%: 174.0/255.0). Primary drivers: Repeated UPI ID across multiple complaints; UPI handle inconsistent with claimed business; Gift card or prepaid voucher payment; Payment details embedded in image or plain text.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "7": {
+    "scan_id": 7,
+    "domain": "invest-example.test",
+    "payment_modes": [
+      "UPI",
+      "UPI QR"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "sample@upi"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 8,
+    "applicable_weight": 255.0,
+    "triggered_weight": 122.0,
+    "payment_risk_percentage": 47.8,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "UPI handle(s) sample@upi appear across 18 distinct complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Site claims institutional/corporate identity while collecting via personal UPI (sample@upi)."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Prepaid-only requirement combined with extreme 80-90% discount or guaranteed return claims."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment coordination relies on unregulated chat channels (Telegram/WhatsApp) or offshore wire."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 8 red flag(s) (weighted score 47.8%: 122.0/255.0). Primary drivers: Repeated UPI ID across multiple complaints; UPI handle inconsistent with claimed business; Payment details embedded in image or plain text; Unauthorised or mimicked payment gateway.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "8": {
+    "scan_id": 8,
+    "domain": "protected-site.test",
+    "payment_modes": [],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": false,
+    "suspicious_payment_indicator": false,
+    "illegal_gateway_indicator": "No",
+    "number_of_red_flags": 0,
+    "applicable_weight": 0.0,
+    "triggered_weight": 0.0,
+    "payment_risk_percentage": 0.0,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 0 red flag(s) (weighted score 0.0%: 0.0/0.0). No payment red flags triggered.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "9": {
+    "scan_id": 9,
+    "domain": "slow-site.test",
+    "payment_modes": [],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": false,
+    "suspicious_payment_indicator": false,
+    "illegal_gateway_indicator": "No",
+    "number_of_red_flags": 0,
+    "applicable_weight": 0.0,
+    "triggered_weight": 0.0,
+    "payment_risk_percentage": 0.0,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 0 red flag(s) (weighted score 0.0%: 0.0/0.0). No payment red flags triggered.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "10": {
+    "scan_id": 10,
+    "domain": "city-library.test",
+    "payment_modes": [],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": false,
+    "suspicious_payment_indicator": false,
+    "illegal_gateway_indicator": "No",
+    "number_of_red_flags": 0,
+    "applicable_weight": 0.0,
+    "triggered_weight": 0.0,
+    "payment_risk_percentage": 0.0,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": false,
+        "triggered": false,
+        "reason": "Not applicable: no payment collection elements observed on site."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 0 red flag(s) (weighted score 0.0%: 0.0/0.0). No payment red flags triggered.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "11": {
+    "scan_id": 11,
+    "domain": "fresh-crypto-bonus.test",
+    "payment_modes": [
+      "UPI",
+      "Crypto",
+      "Gift Card / Voucher",
+      "Wallet"
+    ],
+    "gateway_identified": null,
+    "gateway_domain": null,
+    "upi_ids": [
+      "cryptobonus99@upi"
+    ],
+    "beneficiaries": [],
+    "beneficiary_visible": false,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": true,
+    "suspicious_payment_indicator": true,
+    "illegal_gateway_indicator": "Requires Verification",
+    "number_of_red_flags": 8,
+    "applicable_weight": 255.0,
+    "triggered_weight": 118.0,
+    "payment_risk_percentage": 46.3,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No UPI ID repeated across multiple complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No mismatch between institutional claim and personal UPI observed."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Cryptocurrency wallet / crypto-only transfer requested."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Requests untraceable gift cards/vouchers (gift card, voucher)."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment credentials/QR rendered as raw image or plain text without regulated merchant checkout."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment prompt or credential collection operates outside an authorised merchant/bank domain."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment method offers no verified legal beneficiary or registered merchant name."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Countdown timer, flash sale urgency, or suspension threat paired with payment/credential prompt."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Prepaid-only requirement combined with extreme 80-90% discount or guaranteed return claims."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": true,
+        "reason": "Payment coordination relies on unregulated chat channels (Telegram/WhatsApp) or offshore wire."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 8 red flag(s) (weighted score 46.3%: 118.0/255.0). Primary drivers: Cryptocurrency wallet or crypto-only payment; Gift card or prepaid voucher payment; Payment details embedded in image or plain text; Unauthorised or mimicked payment gateway.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  },
+  "12": {
+    "scan_id": 12,
+    "domain": "new-bakery-orders.test",
+    "payment_modes": [
+      "Gateway"
+    ],
+    "gateway_identified": "Razorpay",
+    "gateway_domain": "rzp.io",
+    "upi_ids": [],
+    "beneficiaries": [
+      "Chennai Artisan Bakery Pvt Ltd"
+    ],
+    "beneficiary_visible": true,
+    "qr_beneficiary_visible": false,
+    "anonymous_payment_indicator": false,
+    "suspicious_payment_indicator": false,
+    "illegal_gateway_indicator": "No",
+    "number_of_red_flags": 0,
+    "applicable_weight": 255.0,
+    "triggered_weight": 0.0,
+    "payment_risk_percentage": 0.0,
+    "red_flags": [
+      {
+        "id": "prf_01_repeated_upi_across_complaints",
+        "name": "Repeated UPI ID across multiple complaints",
+        "description": "Same UPI handle appears in 2 or more distinct NCRP complaints.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No UPI ID repeated across multiple complaints."
+      },
+      {
+        "id": "prf_02_upi_inconsistent_with_business",
+        "name": "UPI handle inconsistent with claimed business",
+        "description": "Site claims corporate, banking, government, or institutional identity while using a personal/unrelated UPI handle.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No mismatch between institutional claim and personal UPI observed."
+      },
+      {
+        "id": "prf_03_multiple_unrelated_upis",
+        "name": "Multiple unrelated UPI IDs or handles",
+        "description": "Site or linked complaint cluster collects funds via 2 or more distinct UPI handles.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Fewer than 2 distinct UPI handles associated."
+      },
+      {
+        "id": "prf_04_payment_link_different_domain",
+        "name": "Payment link points to different domain",
+        "description": "Checkout or payment link redirects or points to an external/unrelated domain.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cross-domain payment link redirection detected."
+      },
+      {
+        "id": "prf_05_crypto_only_or_wallet",
+        "name": "Cryptocurrency wallet or crypto-only payment",
+        "description": "Site or narrative requests cryptocurrency wallet transfers (BTC/ETH/USDT).",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No cryptocurrency payment request observed."
+      },
+      {
+        "id": "prf_06_gift_card_or_voucher",
+        "name": "Gift card or prepaid voucher payment",
+        "description": "Site requests untraceable gift card codes or prepaid vouchers.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No gift-card or voucher payment demand detected."
+      },
+      {
+        "id": "prf_07_payment_details_in_image_or_plain_text",
+        "name": "Payment details embedded in image or plain text",
+        "description": "UPI ID, QR image, or bank details rendered as raw text/image without a regulated checkout widget.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw plain-text/image payment bypass detected."
+      },
+      {
+        "id": "prf_08_payment_id_changed_between_scans",
+        "name": "Payment ID changed between scans of same site",
+        "description": "Collected UPI or payment ID rotated compared to an earlier scan of the same domain.",
+        "weight": 18.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No payment ID rotation detected across scans."
+      },
+      {
+        "id": "prf_09_advance_registration_or_processing_fee",
+        "name": "Advance registration or processing fee demanded",
+        "description": "Requests upfront fee (registration, processing, KYC, or tax) before delivering job, loan, or profit.",
+        "weight": 15.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No advance-fee demand detected."
+      },
+      {
+        "id": "prf_10_unauthorised_or_mimicked_gateway",
+        "name": "Unauthorised or mimicked payment gateway",
+        "description": "Checkout uses unverified payment prompts or mimics a regulated bank/gateway without official domain verification.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No unauthorised/mimicked gateway cue detected."
+      },
+      {
+        "id": "prf_11_direct_bank_transfer_personal_account",
+        "name": "Direct bank transfer / IMPS / NEFT to unverified account",
+        "description": "Requests direct bank transfer/IMPS/NEFT outside an authenticated merchant invoice.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No direct bank transfer prompt observed."
+      },
+      {
+        "id": "prf_12_anonymous_or_missing_beneficiary",
+        "name": "Anonymous payment / missing legal beneficiary name",
+        "description": "Payment prompt or QR code displays no verifiable legal merchant or beneficiary name.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "Beneficiary identity status not anomalous."
+      },
+      {
+        "id": "prf_13_high_urgency_payment_pressure",
+        "name": "Urgency countdown or threat paired with payment",
+        "description": "Uses countdown timers, flash expiry, or account-suspension threats alongside payment collection.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No high-urgency payment pressure detected."
+      },
+      {
+        "id": "prf_14_no_cod_or_unrealistic_discount_prepay",
+        "name": "Prepaid-only checkout with unrealistic discount or return",
+        "description": "Pairs no-COD/prepaid requirement with extreme discounts (80-90% off) or guaranteed returns.",
+        "weight": 12.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No prepaid extreme-offer pattern detected."
+      },
+      {
+        "id": "prf_15_card_or_cvv_pin_harvesting",
+        "name": "Raw card, CVV, ATM PIN, or OTP credential harvesting",
+        "description": "Collects card numbers, CVV, ATM PIN, or netbanking OTP directly on an unverified page.",
+        "weight": 20.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No raw card/CVV/PIN harvesting inputs detected."
+      },
+      {
+        "id": "prf_16_international_or_unregulated_channel",
+        "name": "International wire or chat-only payment coordination",
+        "description": "Coordinates payments or confirmations exclusively over Telegram/WhatsApp or offshore transfer.",
+        "weight": 14.0,
+        "applicable": true,
+        "triggered": false,
+        "reason": "No chat-only or international wire coordination observed."
+      }
+    ],
+    "explanation": "AI-assisted payment assessment flagged 0 red flag(s) (weighted score 0.0%: 0.0/255.0). No payment red flags triggered.",
+    "verification_status": "Pending",
+    "recommendation_notice": "AI-assisted payment recommendation \u2014 requires human verification."
+  }
+}

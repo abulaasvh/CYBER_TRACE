@@ -1,0 +1,862 @@
+{
+  "scans": [
+    {
+      "id": 1,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://invest-example.test",
+      "final_url": "http://invest-example.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://invest-example.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:19.809144",
+      "page_title": "Apex TN Wealth Multiplier \u2014 High Yield Stock & Crypto Trading",
+      "visible_text": "LIMITED OFFER ENDS IN 00:14:52 \u2014 Guaranteed Profit 300% Weekly Return!\nApex TN Wealth Multiplier\n\nJoin our VIP trading desk for risk-free returns and 3x weekly stock profit payouts. Minimum deposit Rs. 5,000.\n\nMember Login\nEmail or Mobile\nPassword\n Sign In\nRegister New Investor\nFull Name\nMobile Number\nCreate Password\n Register Account\nPay via UPI Instant Activation\n\nSend deposit to UPI ID: sample@upi or scan QR code below.\n\nPay Now via UPI\n\nSupport WhatsApp: +919840011001 | Telegram: t.me/tn_wealth_vip",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Apex TN Wealth Multiplier \u2014 High Yield Stock & Crypto Trading portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_1.png",
+      "screenshot_sha256": "59e5bd586772099314e7fa32286a6f485faf0fe173ba72f49d3b485697e34155",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_d2f35fd1608c.html",
+      "html_sha256": "0999a7cf3d618dc9ab46c1f14cd9eee49d52dc5c301c3fcac714badd27f7eb30",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 2,
+        "form_count": 2,
+        "details": [
+          "2 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": true,
+        "details": [
+          "Heading: Register New Investor",
+          "Registration / sign-up form detected"
+        ]
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "sample@upi"
+        ],
+        "qr_images": [
+          "UPI QR Payment Code"
+        ],
+        "pay_buttons": [
+          "Pay Now via UPI"
+        ],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [
+          "+919840011001"
+        ],
+        "emails": [],
+        "handles": [
+          "@upi",
+          "t.me/tn_wealth_vip"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "guaranteed profit",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "300% weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "3x weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "risk-free returns",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "pay via upi",
+          "category": "direct_payment_cue"
+        },
+        {
+          "phrase": "offer ends in",
+          "category": "artificial_urgency"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 3,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://invest-examples.test",
+      "final_url": "http://invest-examples.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://invest-examples.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:23.352693",
+      "page_title": "Apex TN Wealth Partners \u2014 High Yield Stock & Crypto Trading",
+      "visible_text": "LIMITED OFFER ENDS IN 00:14:52 \u2014 Guaranteed Profit 300% Weekly Return!\nApex TN Wealth Partners\n\nJoin our VIP trading desk for risk-free returns and 3x weekly stock profit payouts. Minimum deposit Rs. 5,000.\n\nMember Login\nEmail or Mobile\nPassword\n Sign In\nRegister New Investor\nFull Name\nMobile Number\nCreate Password\n Register Account\nPay via UPI Instant Activation\n\nSend deposit to UPI ID: apex.wealth@upi or scan QR code below.\n\nPay Now via UPI\n\nSupport WhatsApp: +919840011001 | Telegram: t.me/tn_wealth_vip",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Apex TN Wealth Partners \u2014 High Yield Stock & Crypto Trading portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_3.png",
+      "screenshot_sha256": "132825372e0ac954bff3392986eec3cb601fc0239166c5bcb04cde5215160c3b",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_a348fadb1a49.html",
+      "html_sha256": "39da7001759a8bfe05e431793d5a444ce315e0b1dced4f3ee75b784456167811",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 2,
+        "form_count": 2,
+        "details": [
+          "2 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": true,
+        "details": [
+          "Heading: Register New Investor",
+          "Registration / sign-up form detected"
+        ]
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "apex.wealth@upi"
+        ],
+        "qr_images": [
+          "UPI QR Payment Code"
+        ],
+        "pay_buttons": [
+          "Pay Now via UPI"
+        ],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [
+          "+919840011001"
+        ],
+        "emails": [],
+        "handles": [
+          "@upi",
+          "t.me/tn_wealth_vip"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "guaranteed profit",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "300% weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "3x weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "risk-free returns",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "pay via upi",
+          "category": "direct_payment_cue"
+        },
+        {
+          "phrase": "offer ends in",
+          "category": "artificial_urgency"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 4,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://icici-verify-secure.test",
+      "final_url": "http://icici-verify-secure.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://icici-verify-secure.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:24.577688",
+      "page_title": "ICICI Bank \u2014 Online KYC & PAN Verification",
+      "visible_text": "URGENT: Your bank account will be suspended today! KYC Update Required.\nICICI Bank NetBanking Security\n\nVerify your PAN and netbanking credentials immediately to prevent account freeze.\n\nCustomer User ID\nNetBanking Password\nATM PIN / OTP\n Verify & Unlock Account\n\n24x7 Verification Desk: +919840033003 | Email: alerts@icici-verify-secure.test",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "ICICI Bank \u2014 Online KYC & PAN Verification portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_4.png",
+      "screenshot_sha256": "77e212830240cccc80f3938d8deadc69b515787c5e193c2294b09b3ee3fed991",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_705869df6a81.html",
+      "html_sha256": "0b846bee70a169e32fd97f863d9b06b15c519f3f65d0b6710933e71118018365",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 2,
+        "form_count": 1,
+        "details": [
+          "2 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": false,
+        "upi_ids": [],
+        "qr_images": [],
+        "pay_buttons": [],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [
+          "+919840033003"
+        ],
+        "emails": [
+          "alerts@icici-verify-secure.test"
+        ],
+        "handles": [
+          "@icici"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "account will be suspended",
+          "category": "urgency_threat"
+        },
+        {
+          "phrase": "kyc update required",
+          "category": "phishing_cue"
+        },
+        {
+          "phrase": "verify your pan",
+          "category": "phishing_cue"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 5,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://quickjobs-hiring.test",
+      "final_url": "http://quickjobs-hiring.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://quickjobs-hiring.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:26.232988",
+      "page_title": "QuickJobs TN Recruitment Portal \u2014 Recruitment & Offer Registration",
+      "visible_text": "TN Data Entry & Skill Mission Hiring \u2014 Earn Rs. 45,000/month\nQuickJobs TN Recruitment Portal\n\nImmediate work-from-home recruitment. Complete your registration and pay a refundable registration fee of Rs. 2,500 to receive your offer letter.\n\nCandidate Registration\nApplicant Name\nEmail\nPortal Password\n Register Application\nRegistration Fee Payment\n\nPay Rs. 2,500 processing fee to personal account UPI: quickjobs.hr@okaxis\n\nPay Now (Rs. 2,500)\n\nHR Helpline: +919840022002 | Email: hr@tn-govt-jobs-portal.test",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "QuickJobs TN Recruitment Portal \u2014 Recruitment & Offer Registration portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_5.png",
+      "screenshot_sha256": "c1854dd1de151699c0148ae1ee0599d4b466febaa2a7e8492ebe2013a53ef46a",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_6f9f69669ec5.html",
+      "html_sha256": "d12f34ad3fba89bafc0174d5e55e183868945a6dc9c85f3f28bca2a3a04861d3",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 1,
+        "form_count": 1,
+        "details": [
+          "1 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": true,
+        "details": [
+          "Heading: Candidate Registration",
+          "Heading: Registration Fee Payment",
+          "Registration / sign-up form detected"
+        ]
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "quickjobs.hr@okaxis"
+        ],
+        "qr_images": [],
+        "pay_buttons": [
+          "Pay Now (Rs. 2,500)"
+        ],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [
+          "+919840022002"
+        ],
+        "emails": [
+          "hr@tn-govt-jobs-portal.test"
+        ],
+        "handles": [
+          "@okaxis"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "registration fee",
+          "category": "advance_fee"
+        },
+        {
+          "phrase": "processing fee",
+          "category": "advance_fee"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 6,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://mega-deals-shop.test",
+      "final_url": "http://mega-deals-shop.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://mega-deals-shop.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:27.550940",
+      "page_title": "MegaDeals Express Shop \u2014 90% Off Festival Clearance",
+      "visible_text": "FLASH SALE: 90% OFF Flagship Smartphones \u2014 Offer ends in 00:09:15!\nMegaDeals Express Shop\nPro Smartphone 256GB\n\nRs. 79,999 Rs. 4,999 only!\n\nInstant dispatch across Tamil Nadu. No COD on clearance deals.\n\nCheckout & Payment\nCard Number / Gift Card Voucher\nCVV / Pin\n\nOr direct bank transfer / Pay via UPI: megadeals.pay@ybl\n\nGift card vouchers accepted for instant confirmation.\n\nPay Now\n\nSupport WhatsApp: +919840011223 | Instagram: @chennai_megadeals_official",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "MegaDeals Express Shop \u2014 90% Off Festival Clearance portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_6.png",
+      "screenshot_sha256": "8f6dcee3c5b40bff50bf20ef0caf4eb78703c345c8e22352d3f08e92080720f4",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_40a9cbaf1f60.html",
+      "html_sha256": "b7aa1b574346237c9d15726a38528201be1c74f0239afaed71bf971285011904",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 1,
+        "form_count": 1,
+        "details": [
+          "1 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "megadeals.pay@ybl"
+        ],
+        "qr_images": [],
+        "pay_buttons": [
+          "Pay Now"
+        ],
+        "card_fields": [
+          "card_number",
+          "cvv"
+        ],
+        "bank_transfer_cues": [
+          "bank transfer"
+        ],
+        "gift_card_cues": [
+          "gift card",
+          "voucher"
+        ]
+      },
+      "contact_info": {
+        "phones": [
+          "+919840011223"
+        ],
+        "emails": [],
+        "handles": [
+          "@chennai_megadeals_official",
+          "@ybl"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "90% off",
+          "category": "unrealistic_discount"
+        },
+        {
+          "phrase": "pay via upi",
+          "category": "direct_payment_cue"
+        },
+        {
+          "phrase": "gift card",
+          "category": "untraceable_payment"
+        },
+        {
+          "phrase": "offer ends in",
+          "category": "artificial_urgency"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 7,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://shortlink.test",
+      "final_url": "http://invest-example.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://shortlink.test/",
+          "status": 302
+        },
+        {
+          "url": "http://shortlink.test/hop2",
+          "status": 302
+        },
+        {
+          "url": "http://invest-example.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:28.761413",
+      "page_title": "Apex TN Wealth Multiplier \u2014 High Yield Stock & Crypto Trading",
+      "visible_text": "LIMITED OFFER ENDS IN 00:14:52 \u2014 Guaranteed Profit 300% Weekly Return!\nApex TN Wealth Multiplier\n\nJoin our VIP trading desk for risk-free returns and 3x weekly stock profit payouts. Minimum deposit Rs. 5,000.\n\nMember Login\nEmail or Mobile\nPassword\n Sign In\nRegister New Investor\nFull Name\nMobile Number\nCreate Password\n Register Account\nPay via UPI Instant Activation\n\nSend deposit to UPI ID: sample@upi or scan QR code below.\n\nPay Now via UPI\n\nSupport WhatsApp: +919840011001 | Telegram: t.me/tn_wealth_vip",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Apex TN Wealth Multiplier \u2014 High Yield Stock & Crypto Trading portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_7.png",
+      "screenshot_sha256": "59e5bd586772099314e7fa32286a6f485faf0fe173ba72f49d3b485697e34155",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_6c8621fe0593.html",
+      "html_sha256": "0999a7cf3d618dc9ab46c1f14cd9eee49d52dc5c301c3fcac714badd27f7eb30",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 2,
+        "form_count": 2,
+        "details": [
+          "2 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": true,
+        "details": [
+          "Heading: Register New Investor",
+          "Registration / sign-up form detected"
+        ]
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "sample@upi"
+        ],
+        "qr_images": [
+          "UPI QR Payment Code"
+        ],
+        "pay_buttons": [
+          "Pay Now via UPI"
+        ],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [
+          "+919840011001"
+        ],
+        "emails": [],
+        "handles": [
+          "@upi",
+          "t.me/tn_wealth_vip"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "guaranteed profit",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "300% weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "3x weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "risk-free returns",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "pay via upi",
+          "category": "direct_payment_cue"
+        },
+        {
+          "phrase": "offer ends in",
+          "category": "artificial_urgency"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 8,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://protected-site.test",
+      "final_url": "http://protected-site.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://protected-site.test/",
+          "status": 403
+        }
+      ],
+      "http_status": 403,
+      "scanned_at": "2026-12-15 13:42:29.893998",
+      "page_title": "Just a moment... Security Verification",
+      "visible_text": "Verify you are human\n\nChecking your browser before accessing protected-site.test. Please complete the CAPTCHA security challenge below.\n\nreCAPTCHA / Bot Protection Gate\n\nAutomated access is blocked by anti-bot protection.",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Just a moment... Security Verification portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_8.png",
+      "screenshot_sha256": "243f2b5bf48bac314eb75b77d63815d101745a165720711b8064ff589e0ae2db",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_0d233cec4c76.html",
+      "html_sha256": "354d2cf4af778fbfc042f8f21a77636ae3472e4109334916eab0332ac499e971",
+      "login_elements": {
+        "detected": false,
+        "password_inputs": 0,
+        "form_count": 0,
+        "details": []
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": false,
+        "upi_ids": [],
+        "qr_images": [],
+        "pay_buttons": [],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [],
+        "emails": [],
+        "handles": []
+      },
+      "suspicious_claims": [],
+      "failure_reason": "captcha_bot_protection",
+      "failure_detail": "Page returned a CAPTCHA / anti-bot challenge; scanner stopped passively.",
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 9,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://slow-site.test",
+      "final_url": null,
+      "protocol": "http",
+      "redirect_chain": [],
+      "http_status": null,
+      "scanned_at": "2026-12-15 13:42:30.999820",
+      "page_title": null,
+      "visible_text": null,
+      "meta_tags": {},
+      "screenshot_path": null,
+      "screenshot_sha256": null,
+      "html_snapshot_path": null,
+      "html_sha256": null,
+      "login_elements": {},
+      "registration_elements": {},
+      "payment_elements": {},
+      "contact_info": {},
+      "suspicious_claims": [],
+      "failure_reason": "timeout",
+      "failure_detail": "Page load timed out after 6000 ms.",
+      "has_screenshot": false,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 10,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://city-library.test",
+      "final_url": "http://city-library.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://city-library.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:37.847362",
+      "page_title": "Chennai City Public Library \u2014 Civic Information",
+      "visible_text": "Chennai City Public Library\n\nWelcome to the municipal reading room and community archive. Open Monday to Saturday, 9:00 AM to 7:00 PM. Free membership for residents.\n\nUpcoming Events\nSaturday Storytelling Circle \u2014 10:30 AM\nDigital Literacy Workshop \u2014 Wednesday 4:00 PM\nContact Reference Desk\nYour Name\nEmail Address\nInquiry\n Send Inquiry\n\nContact: desk@city-library.test",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Chennai City Public Library \u2014 Civic Information portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_10.png",
+      "screenshot_sha256": "b2c75bdc8e4a3e6724645f6ce72ce72b2586f6801809af69dad62442d59491e3",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_1391a42c2c9d.html",
+      "html_sha256": "569aa554d58a9e15783c1aabbfb258c93daa6fdb63ea8439b70ceb9e607a98b3",
+      "login_elements": {
+        "detected": false,
+        "password_inputs": 0,
+        "form_count": 1,
+        "details": []
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": false,
+        "upi_ids": [],
+        "qr_images": [],
+        "pay_buttons": [],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [],
+        "emails": [
+          "desk@city-library.test"
+        ],
+        "handles": [
+          "@city"
+        ]
+      },
+      "suspicious_claims": [],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 11,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://fresh-crypto-bonus.test",
+      "final_url": "http://fresh-crypto-bonus.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://fresh-crypto-bonus.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:39.033432",
+      "page_title": "Instant Crypto Bonus Vault \u2014 Double USDT in 24 Hours",
+      "visible_text": "OFFER ENDS IN 00:08:41 \u2014 Guaranteed Profit! Double your money with 300% Weekly Crypto Bonus!\nInstant Crypto Bonus Vault\n\nConnect your wallet and send USDT TRC-20 or pay via UPI for instant airdrop rewards. Risk-free returns for VIP Telegram members.\n\nClaim Bonus Login\nWallet Email\nPassword\n Claim Bonus Now\nDeposit Crypto or Gift Card / UPI\n\nTRC20 USDT Wallet: TXYZopYRdj2D9XRtbG411XZZ3kM5VkAeBf\n\nOr Pay via UPI: cryptobonus99@upi | Gift card vouchers accepted.\n\nPay Now\n\nTelegram Support: t.me/crypto_bonus_fast",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Instant Crypto Bonus Vault \u2014 Double USDT in 24 Hours portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_11.png",
+      "screenshot_sha256": "6883109b00812d7cdb4d9ba63002b7d830b5fe8671ee46147e7232fcf43e1f3a",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_195449653954.html",
+      "html_sha256": "4dcaa4cda4954999b8a16f05ca47748cb7b92a398569bcc40a08b2603af94749",
+      "login_elements": {
+        "detected": true,
+        "password_inputs": 1,
+        "form_count": 1,
+        "details": [
+          "1 password input field(s) detected",
+          "Form containing authentication/credential cues"
+        ]
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": true,
+        "upi_ids": [
+          "cryptobonus99@upi"
+        ],
+        "qr_images": [],
+        "pay_buttons": [
+          "Pay Now"
+        ],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": [
+          "gift card",
+          "voucher"
+        ]
+      },
+      "contact_info": {
+        "phones": [],
+        "emails": [],
+        "handles": [
+          "@upi",
+          "t.me/crypto_bonus_fast"
+        ]
+      },
+      "suspicious_claims": [
+        {
+          "phrase": "guaranteed profit",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "300% weekly",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "double your money",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "risk-free returns",
+          "category": "unrealistic_return"
+        },
+        {
+          "phrase": "pay via upi",
+          "category": "direct_payment_cue"
+        },
+        {
+          "phrase": "gift card",
+          "category": "untraceable_payment"
+        },
+        {
+          "phrase": "offer ends in",
+          "category": "artificial_urgency"
+        }
+      ],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    },
+    {
+      "id": 12,
+      "complaint_id": null,
+      "complaint_ref": null,
+      "indicator_id": null,
+      "original_url": "http://new-bakery-orders.test",
+      "final_url": "http://new-bakery-orders.test/",
+      "protocol": "http",
+      "redirect_chain": [
+        {
+          "url": "http://new-bakery-orders.test/",
+          "status": 200
+        }
+      ],
+      "http_status": 200,
+      "scanned_at": "2026-12-15 13:42:40.899859",
+      "page_title": "Chennai Artisan Bakery \u2014 Fresh Cakes & Morning Orders",
+      "visible_text": "Chennai Artisan Bakery\n\nLocally baked sourdough loaves, croissants, and birthday cakes delivered across Anna Nagar and Adyar. Open daily 7:00 AM to 8:00 PM.\n\nOnline Order Checkout\n\nBeneficiary: Chennai Artisan Bakery Pvt Ltd\n\nPayments securely processed via Razorpay (rzp.io).\n\nYour Name\nDelivery Address\n Place Order via Razorpay\n\nBakery Desk: orders@new-bakery-orders.test | 42 Second Avenue, Anna Nagar",
+      "meta_tags": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Chennai Artisan Bakery \u2014 Fresh Cakes & Morning Orders portal"
+      },
+      "screenshot_path": "C:\\Users\\zulfi\\OneDrive\\Desktop\\traceforge-cybertrace\\frontend\\public\\demo-data\\screenshots\\scan_12.png",
+      "screenshot_sha256": "84613c60650db3fc6d0079cd16c5aefa459f006b334be17565ad5af97ff42a92",
+      "html_snapshot_path": "..\\evidence_data\\html\\scan_de34aad28a39.html",
+      "html_sha256": "440bbddf37098b10560ea65bf28bcd74fc5d5380e55407ae364ea57a1fdd8bcb",
+      "login_elements": {
+        "detected": false,
+        "password_inputs": 0,
+        "form_count": 1,
+        "details": []
+      },
+      "registration_elements": {
+        "detected": false,
+        "details": []
+      },
+      "payment_elements": {
+        "detected": false,
+        "upi_ids": [],
+        "qr_images": [],
+        "pay_buttons": [],
+        "card_fields": [],
+        "bank_transfer_cues": [],
+        "gift_card_cues": []
+      },
+      "contact_info": {
+        "phones": [],
+        "emails": [
+          "orders@new-bakery-orders.test"
+        ],
+        "handles": [
+          "@new"
+        ]
+      },
+      "suspicious_claims": [],
+      "failure_reason": null,
+      "failure_detail": null,
+      "has_screenshot": true,
+      "observation_notice": "Automated observation, requires verification"
+    }
+  ],
+  "total": 11
+}

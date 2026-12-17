@@ -1,0 +1,61 @@
+version: "1.0"
+categories:
+  - id: fake_bank
+    name: "Fake Bank"
+    keywords: ["netbanking", "icici", "sbi", "hdfc", "axis bank", "atm pin", "pan", "kyc update", "account will be suspended"]
+    section_79_template: "Impersonation / look-alike banking credential harvesting website"
+
+  - id: fake_government
+    name: "Fake Government"
+    keywords: ["govt", "government", "tn skill mission", "ration card", "subsidy", "ministry", "public recruitment"]
+    section_79_template: "Fraudulent portal impersonating government schemes or recruitment"
+
+  - id: phishing
+    name: "Phishing"
+    keywords: ["verify your pan", "unlock account", "otp", "password", "security verification", "account blocked"]
+    section_79_template: "Credential harvesting / phishing website"
+
+  - id: crypto_scam
+    name: "Crypto Scam"
+    keywords: ["crypto", "usdt", "bitcoin", "btc", "trc20", "wallet", "airdrop", "bonus token", "double crypto"]
+    section_79_template: "Fraudulent cryptocurrency investment or bonus portal"
+
+  - id: fake_investment
+    name: "Fake Investment"
+    keywords: ["investment", "trading", "wealth multiplier", "300% weekly", "3x weekly", "guaranteed profit", "risk-free returns", "ipo", "vip trading"]
+    section_79_template: "Fake high-yield investment and unauthorised financial solicitation portal"
+
+  - id: fake_job
+    name: "Fake Job"
+    keywords: ["job", "hiring", "recruitment", "data entry", "work from home", "registration fee", "offer letter", "hr helpline"]
+    section_79_template: "Fraudulent employment recruitment and advance-fee collection portal"
+
+  - id: fake_shopping
+    name: "Fake Shopping"
+    keywords: ["flash sale", "90% off", "megadeals", "no cod", "smartphone", "gift card", "voucher", "festival clearance"]
+    section_79_template: "Fraudulent online storefront collecting payments without fulfilment"
+
+  - id: fake_customer_care
+    name: "Fake Customer Care"
+    keywords: ["customer care", "helpline", "refund desk", "toll free", "screen share", "anydesk"]
+    section_79_template: "Fraudulent customer support / refund impersonation site"
+
+  - id: impersonation
+    name: "Impersonation"
+    keywords: ["official", "verify", "partner", "authorized desk"]
+    section_79_template: "Brand or entity impersonation website"
+
+  - id: other_cyber_fraud
+    name: "Other Cyber-Fraud"
+    keywords: ["lottery", "prize", "lucky draw", "loan apk", "customs fee"]
+    section_79_template: "Suspected cyber-fraud website"
+
+  - id: suspicious_undetermined
+    name: "Suspicious / Undetermined"
+    keywords: ["captcha", "verify you are human", "timeout", "expired"]
+    section_79_template: "Suspicious endpoint requiring manual verification"
+
+  - id: benign
+    name: "Benign"
+    keywords: ["library", "public library", "bakery", "artisan", "storytelling", "opening hours", "reading room"]
+    section_79_template: "No actionable cyber-fraud indicator verified"

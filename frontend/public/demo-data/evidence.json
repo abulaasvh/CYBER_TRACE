@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "complaint_id": null,
+    "scan_id": 1,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_1.png",
+    "sha256": "59e5bd586772099314e7fa32286a6f485faf0fe173ba72f49d3b485697e34155",
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "chain_hash": "112d0f7c141563183e8037035d68f8820a9e6ab05a6f38b508fa977726a7e926",
+    "source_ref": "scan:1",
+    "metadata_json": {
+      "scan_id": 1,
+      "url": "http://invest-example.test"
+    },
+    "created_at": "2026-12-15T13:42:20.952139"
+  },
+  {
+    "id": 2,
+    "complaint_id": null,
+    "scan_id": 1,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_d2f35fd1608c.html",
+    "sha256": "0999a7cf3d618dc9ab46c1f14cd9eee49d52dc5c301c3fcac714badd27f7eb30",
+    "prev_hash": "112d0f7c141563183e8037035d68f8820a9e6ab05a6f38b508fa977726a7e926",
+    "chain_hash": "9c9ee0f257b39defa75ca488272506e373c0d17bb311e06287a44c7a0eab5bd2",
+    "source_ref": "scan:1",
+    "metadata_json": {
+      "scan_id": 1,
+      "url": "http://invest-example.test"
+    },
+    "created_at": "2026-12-15T13:42:20.955072"
+  },
+  {
+    "id": 3,
+    "complaint_id": 1,
+    "scan_id": 2,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_2.png",
+    "sha256": "a7506e74aa985a320fcc159db9b211064690d6d337af2395d1300049ca03ccb4",
+    "prev_hash": "9c9ee0f257b39defa75ca488272506e373c0d17bb311e06287a44c7a0eab5bd2",
+    "chain_hash": "3a5065fe9454d478e18b032ebbdfe6ff5b9f60f16c7dcf52ccc4c82ef3895737",
+    "source_ref": "scan:2",
+    "metadata_json": {
+      "scan_id": 2,
+      "url": "https://invest-example.test"
+    },
+    "created_at": "2026-12-15T13:42:23.141053"
+  },
+  {
+    "id": 4,
+    "complaint_id": 1,
+    "scan_id": 2,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_bb5bd61e32a0.html",
+    "sha256": "0999a7cf3d618dc9ab46c1f14cd9eee49d52dc5c301c3fcac714badd27f7eb30",
+    "prev_hash": "3a5065fe9454d478e18b032ebbdfe6ff5b9f60f16c7dcf52ccc4c82ef3895737",
+    "chain_hash": "be4fdddc94259a2c713ab785a85bcb29fb2239bc617bdc9fed25007ea2bba2a6",
+    "source_ref": "scan:2",
+    "metadata_json": {
+      "scan_id": 2,
+      "url": "https://invest-example.test"
+    },
+    "created_at": "2026-12-15T13:42:23.142540"
+  },
+  {
+    "id": 5,
+    "complaint_id": null,
+    "scan_id": 3,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_3.png",
+    "sha256": "132825372e0ac954bff3392986eec3cb601fc0239166c5bcb04cde5215160c3b",
+    "prev_hash": "be4fdddc94259a2c713ab785a85bcb29fb2239bc617bdc9fed25007ea2bba2a6",
+    "chain_hash": "6dcd9731667a678b3e787ddcfcda585a729f664fd49afa099a7f8f75f4a5e026",
+    "source_ref": "scan:3",
+    "metadata_json": {
+      "scan_id": 3,
+      "url": "http://invest-examples.test"
+    },
+    "created_at": "2026-12-15T13:42:24.380368"
+  },
+  {
+    "id": 6,
+    "complaint_id": null,
+    "scan_id": 3,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_a348fadb1a49.html",
+    "sha256": "39da7001759a8bfe05e431793d5a444ce315e0b1dced4f3ee75b784456167811",
+    "prev_hash": "6dcd9731667a678b3e787ddcfcda585a729f664fd49afa099a7f8f75f4a5e026",
+    "chain_hash": "904a2eb91a298bd8b23c0991b01d6646bf1c9ab39ac5e4433ca435a64b16a74f",
+    "source_ref": "scan:3",
+    "metadata_json": {
+      "scan_id": 3,
+      "url": "http://invest-examples.test"
+    },
+    "created_at": "2026-12-15T13:42:24.381817"
+  },
+  {
+    "id": 7,
+    "complaint_id": null,
+    "scan_id": 4,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_4.png",
+    "sha256": "77e212830240cccc80f3938d8deadc69b515787c5e193c2294b09b3ee3fed991",
+    "prev_hash": "904a2eb91a298bd8b23c0991b01d6646bf1c9ab39ac5e4433ca435a64b16a74f",
+    "chain_hash": "8125cea0d63ca1fd269b159bb7a8a994f1e69159751c3b9d0e997ad7a5b31b97",
+    "source_ref": "scan:4",
+    "metadata_json": {
+      "scan_id": 4,
+      "url": "http://icici-verify-secure.test"
+    },
+    "created_at": "2026-12-15T13:42:25.961731"
+  },
+  {
+    "id": 8,
+    "complaint_id": null,
+    "scan_id": 4,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_705869df6a81.html",
+    "sha256": "0b846bee70a169e32fd97f863d9b06b15c519f3f65d0b6710933e71118018365",
+    "prev_hash": "8125cea0d63ca1fd269b159bb7a8a994f1e69159751c3b9d0e997ad7a5b31b97",
+    "chain_hash": "3a0bd6c1716feb01f5f8464413fc3e1ee94f65ce1e9a4289e583869db1e44a7a",
+    "source_ref": "scan:4",
+    "metadata_json": {
+      "scan_id": 4,
+      "url": "http://icici-verify-secure.test"
+    },
+    "created_at": "2026-12-15T13:42:25.964194"
+  },
+  {
+    "id": 9,
+    "complaint_id": null,
+    "scan_id": 5,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_5.png",
+    "sha256": "c1854dd1de151699c0148ae1ee0599d4b466febaa2a7e8492ebe2013a53ef46a",
+    "prev_hash": "3a0bd6c1716feb01f5f8464413fc3e1ee94f65ce1e9a4289e583869db1e44a7a",
+    "chain_hash": "b1a3c8126cf8044a917ed62d3af87bd92a21d92ff61b09ce50888e3370e93259",
+    "source_ref": "scan:5",
+    "metadata_json": {
+      "scan_id": 5,
+      "url": "http://quickjobs-hiring.test"
+    },
+    "created_at": "2026-12-15T13:42:27.323812"
+  },
+  {
+    "id": 10,
+    "complaint_id": null,
+    "scan_id": 5,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_6f9f69669ec5.html",
+    "sha256": "d12f34ad3fba89bafc0174d5e55e183868945a6dc9c85f3f28bca2a3a04861d3",
+    "prev_hash": "b1a3c8126cf8044a917ed62d3af87bd92a21d92ff61b09ce50888e3370e93259",
+    "chain_hash": "4980985fdb7871e08bd07441777e927ff7c21620715216ea520163da2660a1f6",
+    "source_ref": "scan:5",
+    "metadata_json": {
+      "scan_id": 5,
+      "url": "http://quickjobs-hiring.test"
+    },
+    "created_at": "2026-12-15T13:42:27.326283"
+  },
+  {
+    "id": 11,
+    "complaint_id": null,
+    "scan_id": 6,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_6.png",
+    "sha256": "8f6dcee3c5b40bff50bf20ef0caf4eb78703c345c8e22352d3f08e92080720f4",
+    "prev_hash": "4980985fdb7871e08bd07441777e927ff7c21620715216ea520163da2660a1f6",
+    "chain_hash": "0fac048de425d2abb559c49ce90e84f13514e162c3b6f27aa71dc2a748628538",
+    "source_ref": "scan:6",
+    "metadata_json": {
+      "scan_id": 6,
+      "url": "http://mega-deals-shop.test"
+    },
+    "created_at": "2026-12-15T13:42:28.493327"
+  },
+  {
+    "id": 12,
+    "complaint_id": null,
+    "scan_id": 6,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_40a9cbaf1f60.html",
+    "sha256": "b7aa1b574346237c9d15726a38528201be1c74f0239afaed71bf971285011904",
+    "prev_hash": "0fac048de425d2abb559c49ce90e84f13514e162c3b6f27aa71dc2a748628538",
+    "chain_hash": "b1618c0d6db292358fc42e9655a11fccbfbf467d2f4429f03e1cc2f54c2a031e",
+    "source_ref": "scan:6",
+    "metadata_json": {
+      "scan_id": 6,
+      "url": "http://mega-deals-shop.test"
+    },
+    "created_at": "2026-12-15T13:42:28.498985"
+  },
+  {
+    "id": 13,
+    "complaint_id": null,
+    "scan_id": 7,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_7.png",
+    "sha256": "59e5bd586772099314e7fa32286a6f485faf0fe173ba72f49d3b485697e34155",
+    "prev_hash": "b1618c0d6db292358fc42e9655a11fccbfbf467d2f4429f03e1cc2f54c2a031e",
+    "chain_hash": "4c116a99d48595c9947b1f334dbd5da663a50b58843791c9d8916d15f87cea49",
+    "source_ref": "scan:7",
+    "metadata_json": {
+      "scan_id": 7,
+      "url": "http://shortlink.test"
+    },
+    "created_at": "2026-12-15T13:42:29.687715"
+  },
+  {
+    "id": 14,
+    "complaint_id": null,
+    "scan_id": 7,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_6c8621fe0593.html",
+    "sha256": "0999a7cf3d618dc9ab46c1f14cd9eee49d52dc5c301c3fcac714badd27f7eb30",
+    "prev_hash": "4c116a99d48595c9947b1f334dbd5da663a50b58843791c9d8916d15f87cea49",
+    "chain_hash": "8d274d98cb65eb7a16615316e8977e876c92fb5a4716c97600e71a2504f0609b",
+    "source_ref": "scan:7",
+    "metadata_json": {
+      "scan_id": 7,
+      "url": "http://shortlink.test"
+    },
+    "created_at": "2026-12-15T13:42:29.689830"
+  },
+  {
+    "id": 15,
+    "complaint_id": null,
+    "scan_id": 8,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_8.png",
+    "sha256": "243f2b5bf48bac314eb75b77d63815d101745a165720711b8064ff589e0ae2db",
+    "prev_hash": "8d274d98cb65eb7a16615316e8977e876c92fb5a4716c97600e71a2504f0609b",
+    "chain_hash": "cbb277683d44a5768c2cb8a33eecd6381c2949e5b37bb408f9da522fbfa4a76f",
+    "source_ref": "scan:8",
+    "metadata_json": {
+      "scan_id": 8,
+      "url": "http://protected-site.test"
+    },
+    "created_at": "2026-12-15T13:42:30.780569"
+  },
+  {
+    "id": 16,
+    "complaint_id": null,
+    "scan_id": 8,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_0d233cec4c76.html",
+    "sha256": "354d2cf4af778fbfc042f8f21a77636ae3472e4109334916eab0332ac499e971",
+    "prev_hash": "cbb277683d44a5768c2cb8a33eecd6381c2949e5b37bb408f9da522fbfa4a76f",
+    "chain_hash": "b4047bda7b682d2d7890ee2398c741c787570eb47600fcc143383eebbdef320b",
+    "source_ref": "scan:8",
+    "metadata_json": {
+      "scan_id": 8,
+      "url": "http://protected-site.test"
+    },
+    "created_at": "2026-12-15T13:42:30.782866"
+  },
+  {
+    "id": 17,
+    "complaint_id": null,
+    "scan_id": 10,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_10.png",
+    "sha256": "b2c75bdc8e4a3e6724645f6ce72ce72b2586f6801809af69dad62442d59491e3",
+    "prev_hash": "b4047bda7b682d2d7890ee2398c741c787570eb47600fcc143383eebbdef320b",
+    "chain_hash": "b6bc314efd23622c819e4f2f2a8c089abcd1cbc995fe4d87782d48d9bca9a466",
+    "source_ref": "scan:10",
+    "metadata_json": {
+      "scan_id": 10,
+      "url": "http://city-library.test"
+    },
+    "created_at": "2026-12-15T13:42:38.777260"
+  },
+  {
+    "id": 18,
+    "complaint_id": null,
+    "scan_id": 10,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_1391a42c2c9d.html",
+    "sha256": "569aa554d58a9e15783c1aabbfb258c93daa6fdb63ea8439b70ceb9e607a98b3",
+    "prev_hash": "b6bc314efd23622c819e4f2f2a8c089abcd1cbc995fe4d87782d48d9bca9a466",
+    "chain_hash": "6ff2194fcba5525e6d05c110b169330932fda2f5b1069d8574929ecf239c7901",
+    "source_ref": "scan:10",
+    "metadata_json": {
+      "scan_id": 10,
+      "url": "http://city-library.test"
+    },
+    "created_at": "2026-12-15T13:42:38.778734"
+  },
+  {
+    "id": 19,
+    "complaint_id": null,
+    "scan_id": 11,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_11.png",
+    "sha256": "6883109b00812d7cdb4d9ba63002b7d830b5fe8671ee46147e7232fcf43e1f3a",
+    "prev_hash": "6ff2194fcba5525e6d05c110b169330932fda2f5b1069d8574929ecf239c7901",
+    "chain_hash": "810cbc5ae1614048eb501e30107c07df3332769d5f1a434b72b7efe6bbc7eb9e",
+    "source_ref": "scan:11",
+    "metadata_json": {
+      "scan_id": 11,
+      "url": "http://fresh-crypto-bonus.test"
+    },
+    "created_at": "2026-12-15T13:42:40.689295"
+  },
+  {
+    "id": 20,
+    "complaint_id": null,
+    "scan_id": 11,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_195449653954.html",
+    "sha256": "4dcaa4cda4954999b8a16f05ca47748cb7b92a398569bcc40a08b2603af94749",
+    "prev_hash": "810cbc5ae1614048eb501e30107c07df3332769d5f1a434b72b7efe6bbc7eb9e",
+    "chain_hash": "084e1c24b51c4c9a1b6387afdfd194c3a1848bd29f874c4a7fd26c918cc29c1e",
+    "source_ref": "scan:11",
+    "metadata_json": {
+      "scan_id": 11,
+      "url": "http://fresh-crypto-bonus.test"
+    },
+    "created_at": "2026-12-15T13:42:40.691291"
+  },
+  {
+    "id": 21,
+    "complaint_id": null,
+    "scan_id": 12,
+    "artifact_type": "screenshot",
+    "file_path": "/demo-data/screenshots/scan_12.png",
+    "sha256": "84613c60650db3fc6d0079cd16c5aefa459f006b334be17565ad5af97ff42a92",
+    "prev_hash": "084e1c24b51c4c9a1b6387afdfd194c3a1848bd29f874c4a7fd26c918cc29c1e",
+    "chain_hash": "3ccf09e5f9c435762d5ed797160a09016b63cf40163539620fa763664f96bce5",
+    "source_ref": "scan:12",
+    "metadata_json": {
+      "scan_id": 12,
+      "url": "http://new-bakery-orders.test"
+    },
+    "created_at": "2026-12-15T13:42:41.854719"
+  },
+  {
+    "id": 22,
+    "complaint_id": null,
+    "scan_id": 12,
+    "artifact_type": "html_snapshot",
+    "file_path": "..\\evidence_data\\html\\scan_de34aad28a39.html",
+    "sha256": "440bbddf37098b10560ea65bf28bcd74fc5d5380e55407ae364ea57a1fdd8bcb",
+    "prev_hash": "3ccf09e5f9c435762d5ed797160a09016b63cf40163539620fa763664f96bce5",
+    "chain_hash": "f8412a6171098413d356b4e4672b047d4d624bb5a408eaf48153abcaa166ed5c",
+    "source_ref": "scan:12",
+    "metadata_json": {
+      "scan_id": 12,
+      "url": "http://new-bakery-orders.test"
+    },
+    "created_at": "2026-12-15T13:42:41.856671"
+  }
+]

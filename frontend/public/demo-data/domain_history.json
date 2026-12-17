@@ -1,0 +1,354 @@
+{
+  "apex-invest-tn.test": {
+    "domain": "apex-invest-tn.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-10-25",
+        "ip_address": "203.0.113.24",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Initial DNS provisioning"
+      }
+    ]
+  },
+  "cdn-decoy-news.test": {
+    "domain": "cdn-decoy-news.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2020-02-14",
+        "ip_address": "104.21.10.10",
+        "nameservers": [
+          "ns1.cloudflare.com",
+          "ns2.cloudflare.com"
+        ],
+        "note": "Benign news site sharing Cloudflare CDN IP/NS (must NOT merge with protected-site.test)"
+      }
+    ]
+  },
+  "chennai-megadeals.test": {
+    "domain": "chennai-megadeals.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-11-01",
+        "ip_address": "203.0.113.102",
+        "nameservers": [
+          "ns1.shop-b.test",
+          "ns2.shop-b.test"
+        ],
+        "note": "Registered 1 day before mega-deals-shop.test via same registrar"
+      }
+    ]
+  },
+  "city-library.test": {
+    "domain": "city-library.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2014-03-15",
+        "ip_address": "192.0.2.50",
+        "nameservers": [
+          "ns1.civicnet.test",
+          "ns2.civicnet.test"
+        ],
+        "note": "Long-standing municipal library domain with stable IP and valid SSL"
+      }
+    ]
+  },
+  "crypto-doubler-ind.test": {
+    "domain": "crypto-doubler-ind.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": []
+  },
+  "expired-site.test": {
+    "domain": "expired-site.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2025-11-02",
+        "ip_address": "192.0.2.250",
+        "nameservers": [
+          "ns1.parking-expired.test",
+          "ns2.parking-expired.test"
+        ],
+        "note": "Domain expired and moved to registrar parking nameservers"
+      }
+    ]
+  },
+  "fresh-crypto-bonus.test": {
+    "domain": "fresh-crypto-bonus.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "ip_address": "203.0.113.235",
+        "nameservers": [
+          "ns1.freshbonus.test",
+          "ns2.freshbonus.test"
+        ],
+        "note": "Brand new 3-day-old crypto bonus domain (not in blacklist or complaint history)"
+      }
+    ]
+  },
+  "icic1-verify-secure.test": {
+    "domain": "icic1-verify-secure.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "ip_address": "203.0.113.82",
+        "nameservers": [
+          "ns1.phish-edge-2.test",
+          "ns2.phish-edge-2.test"
+        ],
+        "note": "Uses identical SSL certificate serial 0x9F44A1B2C3D4"
+      }
+    ]
+  },
+  "icici-verify-secure.test": {
+    "domain": "icici-verify-secure.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "ip_address": "203.0.113.81",
+        "nameservers": [
+          "ns1.phish-edge-1.test",
+          "ns2.phish-edge-1.test"
+        ],
+        "note": "Newly registered 6-day-old phishing look-alike with wildcard/shared cert 0x9F44A1B2C3D4"
+      }
+    ]
+  },
+  "icicibank.com": {
+    "domain": "icicibank.com",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": []
+  },
+  "instant-rupee-loan.test": {
+    "domain": "instant-rupee-loan.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": []
+  },
+  "invest-example.test": {
+    "domain": "invest-example.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-10-20",
+        "ip_address": "203.0.113.10",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Initial registration and DNS A record observed"
+      },
+      {
+        "date": "2026-11-15",
+        "ip_address": "203.0.113.11",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "A record rotated from 203.0.113.10 to 203.0.113.11"
+      }
+    ]
+  },
+  "invest-examples.test": {
+    "domain": "invest-examples.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-11-05",
+        "ip_address": "203.0.113.19",
+        "nameservers": [
+          "ns1.offshore-apexdns.test",
+          "ns2.offshore-apexdns.test"
+        ],
+        "note": "Registered as clone domain sharing offshore-apexdns.test nameservers"
+      }
+    ]
+  },
+  "madurai-megadeals.test": {
+    "domain": "madurai-megadeals.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-11-03",
+        "ip_address": "203.0.113.103",
+        "nameservers": [
+          "ns1.shop-c.test",
+          "ns2.shop-c.test"
+        ],
+        "note": "Registered in same early-November FastCheap Domains batch"
+      }
+    ]
+  },
+  "mega-deals-shop.test": {
+    "domain": "mega-deals-shop.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-11-02",
+        "ip_address": "203.0.113.101",
+        "nameservers": [
+          "ns1.shop-a.test",
+          "ns2.shop-a.test"
+        ],
+        "note": "Bulk registration batch via FastCheap Domains Ltd"
+      }
+    ]
+  },
+  "new-bakery-orders.test": {
+    "domain": "new-bakery-orders.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "ip_address": "192.0.2.88",
+        "nameservers": [
+          "ns1.bakeryhost.test",
+          "ns2.bakeryhost.test"
+        ],
+        "note": "Newly launched legitimate local bakery ordering site"
+      }
+    ]
+  },
+  "nonexistent-site.test": {
+    "domain": "nonexistent-site.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": []
+  },
+  "protected-site.test": {
+    "domain": "protected-site.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2025-07-10",
+        "ip_address": "104.21.10.10",
+        "nameservers": [
+          "ns1.cloudflare.com",
+          "ns2.cloudflare.com"
+        ],
+        "note": "Behind shared Cloudflare CDN proxy (stoplisted for correlation)"
+      }
+    ]
+  },
+  "quickjobs-hiring.test": {
+    "domain": "quickjobs-hiring.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-a.test",
+          "ns2.jobhost-a.test"
+        ],
+        "note": "Co-hosted on BulletHost 198.51.100.44"
+      }
+    ]
+  },
+  "sbi-kyc-update.test": {
+    "domain": "sbi-kyc-update.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "ip_address": "203.0.113.83",
+        "nameservers": [
+          "ns1.phish-edge-3.test",
+          "ns2.phish-edge-3.test"
+        ],
+        "note": "Shares ZeroSSL Sim CA cert serial 0x9F44A1B2C3D4 across bank phishing kit"
+      }
+    ]
+  },
+  "shortlink.test": {
+    "domain": "shortlink.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-11-12",
+        "ip_address": "203.0.113.45",
+        "nameservers": [
+          "ns1.quicklink-dns.test",
+          "ns2.quicklink-dns.test"
+        ],
+        "note": "Shortlink redirector provisioned pointing to invest-example.test"
+      }
+    ]
+  },
+  "slow-site.test": {
+    "domain": "slow-site.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": []
+  },
+  "tn-govt-jobs-portal.test": {
+    "domain": "tn-govt-jobs-portal.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-10-10",
+        "ip_address": "198.51.100.40",
+        "nameservers": [
+          "ns1.jobhost-b.test",
+          "ns2.jobhost-b.test"
+        ],
+        "note": "Initial A record 198.51.100.40"
+      },
+      {
+        "date": "2026-11-01",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-b.test",
+          "ns2.jobhost-b.test"
+        ],
+        "note": "Moved to shared server 198.51.100.44"
+      }
+    ]
+  },
+  "tnjobs-apply.test": {
+    "domain": "tnjobs-apply.test",
+    "is_simulated": true,
+    "simulated_label": "Simulated fixture data",
+    "history": [
+      {
+        "date": "2026-10-29",
+        "ip_address": "198.51.100.44",
+        "nameservers": [
+          "ns1.jobhost-c.test",
+          "ns2.jobhost-c.test"
+        ],
+        "note": "Hosted on shared BulletHost IP 198.51.100.44"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "matches": [
+    {
+      "suspect_domain": "icic1-verify-secure.test",
+      "target_domain": "icici-verify-secure.test",
+      "target_source": "known_domain",
+      "brand_or_status": "Blacklisted",
+      "techniques": [
+        "homoglyph_substitution",
+        "exact_homoglyph_match"
+      ],
+      "similarity_score": 0.96,
+      "edit_distance": 1,
+      "reason": "Homoglyph character substitution mimicking icici-verify-secure.test.",
+      "complaint_count": 10
+    },
+    {
+      "suspect_domain": "invest-examples.test",
+      "target_domain": "invest-example.test",
+      "target_source": "known_domain",
+      "brand_or_status": "Blacklisted",
+      "techniques": [
+        "levenshtein_edit_distance"
+      ],
+      "similarity_score": 0.933,
+      "edit_distance": 1,
+      "reason": "Edit distance 1 (similarity 0.93) from invest-example.test.",
+      "complaint_count": 11
+    },
+    {
+      "suspect_domain": "icici-verify-secure.test",
+      "target_domain": "icicibank.com",
+      "target_source": "protected_brand",
+      "brand_or_status": "ICICI Bank",
+      "techniques": [
+        "hyphen_word_insertion"
+      ],
+      "similarity_score": 0.91,
+      "edit_distance": 14,
+      "reason": "Hyphen/bait keyword insertion (verify, secure) containing brand token 'icici' from icicibank.com.",
+      "complaint_count": 10
+    },
+    {
+      "suspect_domain": "sbi-kyc-update.test",
+      "target_domain": "onlinesbi.sbi",
+      "target_source": "protected_brand",
+      "brand_or_status": "State Bank of India",
+      "techniques": [
+        "hyphen_word_insertion"
+      ],
+      "similarity_score": 0.91,
+      "edit_distance": 14,
+      "reason": "Hyphen/bait keyword insertion (kyc, update) containing brand token 'sbi' from onlinesbi.sbi.",
+      "complaint_count": 10
+    },
+    {
+      "suspect_domain": "sbi-kyc-update.test",
+      "target_domain": "sbi.co.in",
+      "target_source": "protected_brand",
+      "brand_or_status": "State Bank of India",
+      "techniques": [
+        "hyphen_word_insertion"
+      ],
+      "similarity_score": 0.91,
+      "edit_distance": 11,
+      "reason": "Hyphen/bait keyword insertion (kyc, update) containing brand token 'sbi' from sbi.co.in.",
+      "complaint_count": 10
+    },
+    {
+      "suspect_domain": "icic1-verify-secure.test",
+      "target_domain": "icicibank.com",
+      "target_source": "protected_brand",
+      "brand_or_status": "ICICI Bank",
+      "techniques": [
+        "hyphen_word_insertion",
+        "homoglyph_substitution"
+      ],
+      "similarity_score": 0.89,
+      "edit_distance": 14,
+      "reason": "Hyphen/bait keyword insertion (verify, secure) containing brand token 'icici' from icicibank.com.",
+      "complaint_count": 10
+    }
+  ],
+  "total": 6
+}

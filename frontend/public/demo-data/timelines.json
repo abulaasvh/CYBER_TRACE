@@ -1,0 +1,376 @@
+{
+  "1": {
+    "website_id": 1,
+    "domain": "invest-example.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:19.809144",
+        "detail": "http://invest-example.test -> HTTP 200 (ok)",
+        "source": "scan:1"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.906054",
+        "detail": "Mode=fixture, Registrar=OffshorePrivacy Registrar LLC, Age=55 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:46.379241",
+        "detail": "Fake Investment | 68.3% (High)",
+        "source": "assessment:1"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.506234+00:00",
+        "detail": "Status=Confirmed Blacklisted (TN Cyber Cell Watchlist)",
+        "source": "TN Cyber Cell Watchlist"
+      }
+    ]
+  },
+  "3": {
+    "website_id": 3,
+    "domain": "invest-examples.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:23.352693",
+        "detail": "http://invest-examples.test -> HTTP 200 (ok)",
+        "source": "scan:3"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.993116",
+        "detail": "Mode=fixture, Registrar=OffshorePrivacy Registrar LLC, Age=39 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:46.610386",
+        "detail": "Fake Investment | 71.8% (High)",
+        "source": "assessment:2"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.571766+00:00",
+        "detail": "Status=Suspected (Local NCRP Reported Indicators File)",
+        "source": "Local NCRP Reported Indicators File"
+      }
+    ]
+  },
+  "4": {
+    "website_id": 4,
+    "domain": "icici-verify-secure.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:24.577688",
+        "detail": "http://icici-verify-secure.test -> HTTP 200 (ok)",
+        "source": "scan:4"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.659053",
+        "detail": "Mode=fixture, Registrar=AnonShield Domains, Age=6 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:46.841577",
+        "detail": "Fake Bank | 80.8% (Critical)",
+        "source": "assessment:3"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.637870+00:00",
+        "detail": "Status=Confirmed Blacklisted (Banking CERT Advisory (Sim))",
+        "source": "Banking CERT Advisory (Sim)"
+      }
+    ]
+  },
+  "5": {
+    "website_id": 5,
+    "domain": "quickjobs-hiring.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:26.232988",
+        "detail": "http://quickjobs-hiring.test -> HTTP 200 (ok)",
+        "source": "scan:5"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:44.495865",
+        "detail": "Mode=fixture, Registrar=BulletReg International, Age=57 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:47.128870",
+        "detail": "Fake Job | 58.0% (High)",
+        "source": "assessment:4"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.700434+00:00",
+        "detail": "Status=Reported (Local NCRP Reported Indicators File)",
+        "source": "Local NCRP Reported Indicators File"
+      }
+    ]
+  },
+  "6": {
+    "website_id": 6,
+    "domain": "mega-deals-shop.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:27.550940",
+        "detail": "http://mega-deals-shop.test -> HTTP 200 (ok)",
+        "source": "scan:6"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:44.160916",
+        "detail": "Mode=fixture, Registrar=FastCheap Domains Ltd, Age=42 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:47.360226",
+        "detail": "Fake Shopping | 68.7% (High)",
+        "source": "assessment:5"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.770285+00:00",
+        "detail": "Status=Reported (Local NCRP Reported Indicators File)",
+        "source": "Local NCRP Reported Indicators File"
+      }
+    ]
+  },
+  "7": {
+    "website_id": 7,
+    "domain": "invest-example.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:28.761413",
+        "detail": "http://shortlink.test -> HTTP 200 (ok)",
+        "source": "scan:7"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.906054",
+        "detail": "Mode=fixture, Registrar=OffshorePrivacy Registrar LLC, Age=55 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:47.705053",
+        "detail": "Fake Investment | 72.4% (High)",
+        "source": "assessment:6"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.835323+00:00",
+        "detail": "Status=Confirmed Blacklisted (TN Cyber Cell Watchlist)",
+        "source": "TN Cyber Cell Watchlist"
+      }
+    ]
+  },
+  "8": {
+    "website_id": 8,
+    "domain": "protected-site.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:29.893998",
+        "detail": "http://protected-site.test -> HTTP 403 (captcha_bot_protection)",
+        "source": "scan:8"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:44.411619",
+        "detail": "Mode=fixture, Registrar=Standard Domains Corp, Age=522 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:47.861712",
+        "detail": "Suspicious / Undetermined | 23.3% (Low)",
+        "source": "assessment:7"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.901943+00:00",
+        "detail": "Status=Suspected (Local NCRP Reported Indicators File)",
+        "source": "Local NCRP Reported Indicators File"
+      }
+    ]
+  },
+  "9": {
+    "website_id": 9,
+    "domain": "slow-site.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:30.999820",
+        "detail": "http://slow-site.test -> HTTP N/A (timeout)",
+        "source": "scan:9"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:44.743951",
+        "detail": "Mode=fixture, Registrar=BudgetNames Co, Age=103 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:48.031695",
+        "detail": "Suspicious / Undetermined | 16.7% (Low)",
+        "source": "assessment:8"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:49.971681+00:00",
+        "detail": "Status=Not Found (Configured Local Watchlists)",
+        "source": "Configured Local Watchlists"
+      }
+    ]
+  },
+  "10": {
+    "website_id": 10,
+    "domain": "city-library.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:37.847362",
+        "detail": "http://city-library.test -> HTTP 200 (ok)",
+        "source": "scan:10"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.217425",
+        "detail": "Mode=fixture, Registrar=National Informatics Registrar, Age=4657 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:48.200438",
+        "detail": "Benign | 4.0% (Low)",
+        "source": "assessment:9"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:50.031193+00:00",
+        "detail": "Status=Not Found (Configured Local Watchlists)",
+        "source": "Configured Local Watchlists"
+      }
+    ]
+  },
+  "11": {
+    "website_id": 11,
+    "domain": "fresh-crypto-bonus.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:39.033432",
+        "detail": "http://fresh-crypto-bonus.test -> HTTP 200 (ok)",
+        "source": "scan:11"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:43.493973",
+        "detail": "Mode=fixture, Registrar=AnonShield Domains, Age=3 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:48.497918",
+        "detail": "Crypto Scam | 64.8% (High)",
+        "source": "assessment:10"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:50.096439+00:00",
+        "detail": "Status=Not Found (Configured Local Watchlists)",
+        "source": "Configured Local Watchlists"
+      }
+    ]
+  },
+  "12": {
+    "website_id": 12,
+    "domain": "new-bakery-orders.test",
+    "events": [
+      {
+        "event": "Website scan captured",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:40.899859",
+        "detail": "http://new-bakery-orders.test -> HTTP 200 (ok)",
+        "source": "scan:12"
+      },
+      {
+        "event": "Domain intelligence retrieved",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:44.251064",
+        "detail": "Mode=fixture, Registrar=GoDaddy India Sim LLC, Age=12 days",
+        "source": "Simulated Fixture (data/intel_fixtures.json)"
+      },
+      {
+        "event": "AI risk assessment generated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:48.654747",
+        "detail": "Benign | 7.9% (Low)",
+        "source": "assessment:11"
+      },
+      {
+        "event": "Blacklist status evaluated",
+        "time_label": "Captured Time",
+        "timestamp": "2026-12-15T13:42:50.199004+00:00",
+        "detail": "Status=Not Found (Configured Local Watchlists)",
+        "source": "Configured Local Watchlists"
+      }
+    ]
+  }
+}
